@@ -1,0 +1,19 @@
+{
+	"id": "die-familie-ohne-namen",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Die Familie ohne Namen",
+	"slug": "die-familie-ohne-namen",
+	"aliases": [
+		"Famille-sans-nom / Famille sans nom"
+	],
+	"year": 1889,
+	"year_display": "1889",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der junge Jean Morgaz wächst in Kanada unter einem Schatten auf, den niemand ausspricht: Sein Vater war ein Hochverräter, der die Familie mit in den Untergang riss. Als 1837 der Aufstand der Patrioten ausbricht, tritt Jean der Bewegung unter fremdem Namen bei, während sein Bruder Pierre auf der Seite der Unterdrücker kämpft. Doch die Liebe zu einer Frau, die nicht wissen darf, wer er ist, und das Geheimnis seines Namens treiben ihn in eine Zwickmühle, die tödlicher ist als jede Schlacht.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

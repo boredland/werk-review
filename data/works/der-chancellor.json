@@ -1,0 +1,19 @@
+{
+	"id": "der-chancellor",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Der Chancellor",
+	"slug": "der-chancellor",
+	"aliases": [
+		"Le Chancellor"
+	],
+	"year": 1875,
+	"year_display": "1875",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Aus dem Logbuch des Passagiers J. R. Kazallon entsteht ein Tagebuch des Grauens: Der Dreimaster „Chancellor\" beginnt zu treiben, das Wasser an Bord wird vergiftet, und unter der Crew regt sich Aufstand und Wahn. Die Überlebenden stechen in einem Ruderboot in See, wobei Hunger sie zu Taten treibt, die niemand für möglich hielt. Wer von ihnen wird je Land sichten, und was ist aus den Männern geworden, die noch gestern segelten?",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

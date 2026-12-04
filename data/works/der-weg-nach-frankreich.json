@@ -1,0 +1,19 @@
+{
+	"id": "der-weg-nach-frankreich",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Der Weg nach Frankreich",
+	"slug": "der-weg-nach-frankreich",
+	"aliases": [
+		"Le Chemin de France"
+	],
+	"year": 1887,
+	"year_display": "1887",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der französische Rittmeister Natalis Delpierre reist 1792 in den kleinen deutschen Ort Belzingen, um seine Schwester Irma zu besuchen, die dort der Familie Keller dient. Doch als Deutschland dem revolutionären Frankreich den Krieg erklärt, werden alle Franzosen des Landes verwiesen, und der junge Jean Keller, der mit der Französin Marthe de Laurany verlobt ist, steht zwischen zwei Vaterländern. Die Gruppe flüchtet Richtung Grenze, während Jean, dem Verrat und Hinrichtung drohen, seinen eigenen Weg nach Frankreich finden muss.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

@@ -1,0 +1,19 @@
+{
+	"id": "ein-drama-in-livland",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Ein Drama in Livland",
+	"slug": "ein-drama-in-livland",
+	"aliases": [
+		"Un drame en Livonie"
+	],
+	"year": 1904,
+	"year_display": "1904",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der entflohene Sibirien-Deportierte Wladimir Yanof kehrt an die Grenze Livlands zurück, um die Familie seines alten Freundes, des Schullehrers Dimitri Nicolef, zu sehen, deren Tochter Ilka er liebt. Doch Nicolef steht unter Mordanklage: Der Bankbote Poch wurde in einer Gaststube erschlagen, und der Gelehrte hat bei der Nachforschung geschwiegen, weshalb er inkognito dort war. Zwischen deutschen Geheimbünden, zaristischen Spitzeln und einem nie geklärten Raubmord führt eine einzige Wahrheit, die Ilka und Wladimir um alles bringen könnte.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

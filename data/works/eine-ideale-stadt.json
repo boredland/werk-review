@@ -1,0 +1,19 @@
+{
+	"id": "eine-ideale-stadt",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Eine ideale Stadt",
+	"slug": "eine-ideale-stadt",
+	"aliases": [
+		"Une ville idéale"
+	],
+	"year": 1875,
+	"year_display": "1875",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Jules Verne erzählt der Akademie von Amiens von einem Traum, in dem er durch seine Heimatstadt läuft, wie sie im Jahr 2000 aussehen wird, und erkennt kaum wieder, was er sieht. Breite Straßen, gesunde Häuser, soziale Fürsorge und Technologie, die dem Menschen dient, sind aus dem alten Amiens eine Utopie geworden, die der Erzähler halb bewundernd, halb amüsiert beschreitet. Doch im Traum lauern auch die Schatten, die eine solche Stadt erst denkbar machen, und wer genau hinhört, hört noch etwas von dem Roman, den Verne damals nie veröffentlichen durfte.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

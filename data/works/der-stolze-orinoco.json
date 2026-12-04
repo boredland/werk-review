@@ -1,0 +1,19 @@
+{
+	"id": "der-stolze-orinoco",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Der stolze Orinoco",
+	"slug": "der-stolze-orinoco",
+	"aliases": [
+		"Le Superbe Orénoque"
+	],
+	"year": 1898,
+	"year_display": "1898",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der junge Jean de Kermor bricht mit dem treuen Sergeant Martial den Orinoco hinauf, um seinen verschollenen Vater, einen französischen Oberst, zu finden, der zuletzt an einem Ufer dieses Stroms gesehen wurde. Unterwegs geraten die beiden in den Bann eines gefürchteten Banditen, der die Ufer mit Angst beherrscht und scheinbar mit Jeans Geheimnis verwoben ist. Was Jean dort an einer Flussbiegung erwartet, ist nicht das Wiedersehen, sondern ein Rätsel, das sein Leben umschreiben wird.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

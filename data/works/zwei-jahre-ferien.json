@@ -1,0 +1,19 @@
+{
+	"id": "zwei-jahre-ferien",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Zwei Jahre Ferien",
+	"slug": "zwei-jahre-ferien",
+	"aliases": [
+		"Deux ans de vacances"
+	],
+	"year": 1888,
+	"year_display": "1888",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Fünfzehn Knaben einer neuseeländischen Schule stranden nach einem Sturm ohne Erwachsene auf einer einsamen Insel und müssen zwei Jahre überleben, unter sich. Der umsichtige Briant und der ruhige Gordon kämpfen gegen den verwöhnten Donagan um die Führung, während die Jungen lernen, was Freiheit wirklich kostet. Doch die Insel birgt ein Geheimnis: Zwei entflohene Sträflinge lauern in der Dunkelheit, und einer von ihnen wird zum Schicksal der Jungen.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

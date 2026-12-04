@@ -1,0 +1,19 @@
+{
+	"id": "von-der-erde-zum-mond",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Von der Erde zum Mond",
+	"slug": "von-der-erde-zum-mond",
+	"aliases": [
+		"De la terre à la lune"
+	],
+	"year": 1865,
+	"year_display": "1865",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der Präsident des Ballonklubs, Impey Barbicane, kündigt ein Projekt, das den Atem aller Welt anhalten soll: Ein gewaltiges Geschütz soll eine Kapsel mit Menschen zum Mond schießen. Finanzkrach, Rivalität und der exzentrische Michel Ardan sorgen dafür, dass aus dem Experiment ein Wettlauf wird, den Barbicane am Ende selbst mit antritt. Doch während das Projectil Richtung Mond startet, bleibt offen, ob es je dort ankommen wird.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

@@ -1,0 +1,18 @@
+[
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/jules-verne/books/die-eissphinx-erster-band",
+		"label": "Die Eissphinx"
+	},
+	{
+		"source": "Internet Archive",
+		"format": "Volltext / Download",
+		"url": "https://archive.org/details/bub_gb_jIIyAQAAMAAJ",
+		"label": "Die Eissphinx",
+		"formats": [
+			"EPUB",
+			"Text PDF"
+		]
+	}
+]

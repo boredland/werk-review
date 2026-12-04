@@ -1,0 +1,19 @@
+{
+	"id": "der-herr-der-welt",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Der Herr der Welt",
+	"slug": "der-herr-der-welt",
+	"aliases": [
+		"Maître-du-monde"
+	],
+	"year": 1904,
+	"year_display": "1904",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der Bundesinspektor John Strock wird in die Berge der Blue Ridge geschickt, wo über dem Krater „Great Eyrie\" ein unheimliches Leuchten erscheint und Gerüchte von einem Meisterwerk der Technik die Ämter alarmieren. Als Strock das Plateau erklimmt, steht er vor einer Maschine, die zu Land, zu Wasser und in der Luft gleichermaßen siegt, gelenkt von einem Mann, der sich „Meister der Welt\" nennt. Doch jede Jagd nach dem Phantasten endet damit, dass Strock begreift: Der Feind ist nicht die Maschine, sondern der Wille, der sie lenkt.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

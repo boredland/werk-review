@@ -1,0 +1,15 @@
+[
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/meister-zacharius-by-jules-verne/",
+		"label": "Meister Zacharius",
+		"librivox_id": "3076"
+	},
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/jules-verne/books/meister-zacharius/",
+		"label": "Meister Zacharius"
+	}
+]

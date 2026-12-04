@@ -1,0 +1,19 @@
+{
+	"id": "die-meuterer-von-der-bounty",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Die Meuterer von der Bounty",
+	"slug": "die-meuterer-von-der-bounty",
+	"aliases": [
+		"Les révoltés de la Bounty"
+	],
+	"year": 1879,
+	"year_display": "1879",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Auf der „Bounty\" meutert die Crew gegen den unbarmherzigen Kapitän William Bligh und setzt ihn mit einigen Getreuen in einem offenen Boot aus. Was als Todesurteil beginnt, wird zur epischen Fahrt über Tausende Seemeilen, während in Tahiti die Mörder des Kapitäns ein kurzes Paradies erleben. Doch Bligh kehrt zurück, und für den jungen Fähnrich Peter Heywood beginnt ein Prozess, in dem niemand vorhersehen kann, wer als Schuldiger und wer als Getreuer dasteht.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

@@ -1,0 +1,15 @@
+[
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/les-tribulations-dun-chinois-en-chine-by-jules-verne/",
+		"label": "Tribulations d'un chinois en Chine",
+		"librivox_id": "4013"
+	},
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/jules-verne/books/die-leiden-eines-chinesen-in-china/",
+		"label": "Die Leiden eines Chinesen in China"
+	}
+]

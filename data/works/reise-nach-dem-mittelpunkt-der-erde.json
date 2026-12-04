@@ -1,0 +1,19 @@
+{
+	"id": "reise-nach-dem-mittelpunkt-der-erde",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Reise nach dem Mittelpunkt der Erde",
+	"slug": "reise-nach-dem-mittelpunkt-der-erde",
+	"aliases": [
+		"Voyage au centre de la terre / Reise zum Mittelpunkt der Erde / Die Reise zum Mittelpunkt der Erde"
+	],
+	"year": 1864,
+	"year_display": "1864",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der hitzige Gelehrte Professor Otto Lidenbrock entziffert mit seinem Neffen Axel eine verschlüsselte Botschaft des Alchemisten Arne Saknussemm, die den Weg zum Mittelpunkt der Erde verrät. Über Island und einen erloschenen Vulkan steigen die beiden mit dem Führer Hans hinab in unterirdische Meere, Urwälder und Katastrophen, die keine Wissenschaft erklärt. Doch als ihr Rückweg versperrt wird, ahnen sie nicht, welche Naturgewalten sie noch erwarten.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

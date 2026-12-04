@@ -1,0 +1,19 @@
+{
+	"id": "das-testament-eines-exzentrischen",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Das Testament eines Exzentrischen",
+	"slug": "das-testament-eines-exzentrischen",
+	"aliases": [
+		"Le Testament d’un excentrique"
+	],
+	"year": 1899,
+	"year_display": "1899",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der verstorbene Millionär William J. Hypperbone aus Chicago hat testamentarisch ein Spiel verordnet: Sein Vermögen fällt demjenigen seiner sechs ausgelosten Mitspieler zu, der das „Edle Gänsespiel\" als lebendiges Würfelspiel quer durch die USA gewinnt. Unter den Kandidaten sind der Maler Max Réal, der Boxer Tom Crabbe, die Verkäuferin Lissy Wag und der geizige Pfandleiher Hermann Titbury, die mit Taxis, Eisenbahnen und Zufall über die Bundesstaaten hüpfen. Doch ein siebter Spieler reist unter geheimnisvoller Flagge mit, und niemand ahnt, wer er ist und was er wirklich will.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

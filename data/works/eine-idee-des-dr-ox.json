@@ -1,0 +1,19 @@
+{
+	"id": "eine-idee-des-dr-ox",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Eine Idee des Dr. Ox",
+	"slug": "eine-idee-des-dr-ox",
+	"aliases": [
+		"Le Docteur Ox"
+	],
+	"year": 1874,
+	"year_display": "1874",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "In der verschlafenen Stadt Quiquendone, in der selbst der Wetterhahn zu langsam zum Krähen ist, bietet der sonderbare Dr. Ox mit seinem Assistenten Ygène der Stadt kostenlos Gaslicht an. Doch in Wirklichkeit pumpt der Physiker den Bürgern hochkonzentrierten Sauerstoff in die Lungen, und aus dem friedlichen Städtchen wird binnen Wochen ein Tollhaus, in dem der kleinste Krach ein Schwertduell und die Eisbahn ein Schlachtfeld wird. Wofür das Experiment wirklich gedacht war, wird erst am Ende offenbar, wenn alles zu verschwinden beginnt.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

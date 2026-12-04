@@ -1,0 +1,19 @@
+{
+	"id": "robur-der-sieger",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Robur der Sieger",
+	"slug": "robur-der-sieger",
+	"aliases": [
+		"Robur-le-conquérant"
+	],
+	"year": 1886,
+	"year_display": "1886",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der Streit zwischen Ballonfahrern und Flugmaschinen-Befürwortern wird jäh unterbrochen, als der geheimnisvolle Robur den Präsidenten Uncle Prudent und dessen Rivalen Phil Evans entführt. An Bord seines riesigen Luftschiffs „Albatross\", angetrieben von flatternden Rotoren, jagt er sie über Kontinente und Ozeane, um die Zukunft der Luftfahrt zu beweisen. Doch die Gefangenen planen Flucht, und Robur ahnt nicht, dass sein Meisterwerk über einem Vulkan enden könnte.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

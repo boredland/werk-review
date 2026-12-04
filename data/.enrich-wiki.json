@@ -901,7 +901,7 @@
 	},
 	"der-consolidator": {
 		"hash": "c820983cff0d",
-		"at": "2026-10-31"
+		"at": "2026-12-04"
 	},
 	"die-glueckliche-maetresse": {
 		"hash": "c3f4403f66a4",
@@ -925,7 +925,7 @@
 	},
 	"robinson-crusoe-romanzyklus": {
 		"hash": "c81cd1cc579b",
-		"at": "2026-10-31"
+		"at": "2026-12-04"
 	},
 	"mr-duncan-campbell": {
 		"hash": "5ae56b48cba1",
@@ -3209,7 +3209,7 @@
 	},
 	"verlorenes-gesicht-erzaehlband": {
 		"hash": "5c6b6ce01aed",
-		"at": "2026-11-03"
+		"at": "2026-12-04"
 	},
 	"unter-dem-sonnenzelt": {
 		"hash": "97fcf12f2e34",
@@ -3265,11 +3265,11 @@
 	},
 	"michael-der-bruder-jerrys": {
 		"hash": "e128e6a248fa",
-		"at": "2026-11-03"
+		"at": "2026-12-04"
 	},
 	"jan-der-unverbesserliche": {
 		"hash": "5c8570d631b1",
-		"at": "2026-11-03"
+		"at": "2026-12-04"
 	},
 	"catriona": {
 		"hash": "6489f94f14c1",
@@ -3349,7 +3349,7 @@
 	},
 	"der-dynamitverschwoerer": {
 		"hash": "acf8a4247975",
-		"at": "2026-10-31"
+		"at": "2026-12-04"
 	},
 	"die-schatzinsel": {
 		"hash": "1415a08e1574",
@@ -3725,7 +3725,7 @@
 	},
 	"der-stein-der-tiefe-ein-guckkasten": {
 		"hash": "586b9e9e6277",
-		"at": "2026-10-31"
+		"at": "2026-12-04"
 	},
 	"der-troedler-wasserturm": {
 		"hash": "cde02bd46e78",
@@ -3773,7 +3773,7 @@
 	},
 	"dr-haselmeyers-weißer-kakadu": {
 		"hash": "89ec9be5a3d6",
-		"at": "2026-10-31"
+		"at": "2026-12-04"
 	},
 	"die-seltsamen-abenteuer-des-bankiers-hugendubel": {
 		"hash": "7513d812fadd",
@@ -3789,7 +3789,7 @@
 	},
 	"knickebein-eine-nervoese-trilogie": {
 		"hash": "a585fe2b93d4",
-		"at": "2026-10-31"
+		"at": "2026-12-04"
 	},
 	"im-palast-von-minos": {
 		"hash": "44c4526c93c4",
@@ -4202,5 +4202,357 @@
 	"die-elenden": {
 		"hash": "4c10334cb478",
 		"at": "2026-11-25"
+	},
+	"claudius-bombarnac": {
+		"hash": "3aa043f55ea5",
+		"at": "2026-12-04"
+	},
+	"clovis-dardentor": {
+		"hash": "f8fd9493ed76",
+		"at": "2026-12-04"
+	},
+	"abenteuer-des-kapitaen-hatteras": {
+		"hash": "48aaa5987b60",
+		"at": "2026-12-04"
+	},
+	"das-dorf-in-den-lueften": {
+		"hash": "3a09818a9fe7",
+		"at": "2026-12-04"
+	},
+	"das-reisebuero-thompson-co": {
+		"hash": "5736189266da",
+		"at": "2026-12-04"
+	},
+	"das-land-der-pelze": {
+		"hash": "9dd3b1889521",
+		"at": "2026-12-04"
+	},
+	"das-karpatenschloss": {
+		"hash": "17bed8259080",
+		"at": "2026-12-04"
+	},
+	"das-dampfhaus": {
+		"hash": "193ab8486ea2",
+		"at": "2026-12-04"
+	},
+	"das-testament-eines-exzentrischen": {
+		"hash": "33993e56775d",
+		"at": "2026-12-04"
+	},
+	"abenteuer-von-drei-russen-und-drei-englaendern-in-suedafrika": {
+		"hash": "b7921047e72d",
+		"at": "2026-12-04"
+	},
+	"caesar-cascabel": {
+		"hash": "4bb74348db53",
+		"at": "2026-12-04"
+	},
+	"der-archipel-in-flammen": {
+		"hash": "4afe561ff995",
+		"at": "2026-12-04"
+	},
+	"das-zweite-vaterland": {
+		"hash": "c397cce4882d",
+		"at": "2026-12-04"
+	},
+	"der-chancellor": {
+		"hash": "ef2ffb86e7c2",
+		"at": "2026-12-04"
+	},
+	"der-einbruch-des-meeres": {
+		"hash": "1ea87db2a726",
+		"at": "2026-12-04"
+	},
+	"der-findling": {
+		"hash": "5a1be04080f9",
+		"at": "2026-12-04"
+	},
+	"der-goldvulkan": {
+		"hash": "f6c6535cc09b",
+		"at": "2026-12-04"
+	},
+	"der-graf-von-chanteleine": {
+		"hash": "0c250e1c58f4",
+		"at": "2026-12-04"
+	},
+	"der-gruene-strahl": {
+		"hash": "c27caad8a872",
+		"at": "2026-12-04"
+	},
+	"der-herr-der-welt": {
+		"hash": "fa40420efb30",
+		"at": "2026-12-04"
+	},
+	"der-humbug": {
+		"hash": "d10c1f249991",
+		"at": "2026-12-04"
+	},
+	"der-leuchtturm-am-ende-der-welt": {
+		"hash": "a5bbbd5a00a1",
+		"at": "2026-12-04"
+	},
+	"der-pilot-von-der-donau": {
+		"hash": "1276a5885608",
+		"at": "2026-12-04"
+	},
+	"der-stolze-orinoco": {
+		"hash": "9c27b1a2f5bb",
+		"at": "2026-12-04"
+	},
+	"der-suedstern-oder-das-land-der-diamanten": {
+		"hash": "128cf5460433",
+		"at": "2026-12-04"
+	},
+	"der-weg-nach-frankreich": {
+		"hash": "78706cbf0f87",
+		"at": "2026-12-04"
+	},
+	"die-eissphinx": {
+		"hash": "4e0cf7f72204",
+		"at": "2026-12-04"
+	},
+	"die-belagerung-roms": {
+		"hash": "9706897b969f",
+		"at": "2026-12-04"
+	},
+	"die-familie-ohne-namen": {
+		"hash": "bc53d5565741",
+		"at": "2026-12-04"
+	},
+	"die-blockadebrecher": {
+		"hash": "0b681b9f1511",
+		"at": "2026-12-04"
+	},
+	"die-fuenfhundert-millionen-der-begum": {
+		"hash": "b4ccf2750b2d",
+		"at": "2026-12-04"
+	},
+	"die-gebrueder-kip": {
+		"hash": "274443d46962",
+		"at": "2026-12-04"
+	},
+	"die-froehlichen-leiden-dreier-reisender-in-skandinavien-fragment": {
+		"hash": "70f08fcaf307",
+		"at": "2026-12-04"
+	},
+	"die-geheimnisvolle-insel": {
+		"hash": "65099b69ea3e",
+		"at": "2026-12-04"
+	},
+	"die-historien-von-jean-marie-cabidoulin": {
+		"hash": "c621f5a8fea3",
+		"at": "2026-12-04"
+	},
+	"die-hochzeit-des-herrn-anselme-des-tilleuls": {
+		"hash": "cae0df6acd02",
+		"at": "2026-12-04"
+	},
+	"die-jangada": {
+		"hash": "8bb62f42792c",
+		"at": "2026-12-04"
+	},
+	"die-jagd-nach-dem-meteor": {
+		"hash": "1bfd02a25146",
+		"at": "2026-12-04"
+	},
+	"die-kinder-des-kapitaens-grant": {
+		"hash": "7c4cc75d7bb5",
+		"at": "2026-12-04"
+	},
+	"die-leiden-eines-chinesen-in-china": {
+		"hash": "d8a7bed2f9a4",
+		"at": "2026-12-04"
+	},
+	"die-meuterer-von-der-bounty": {
+		"hash": "2578d9de223b",
+		"at": "2026-12-04"
+	},
+	"die-propellerinsel": {
+		"hash": "035b41c82644",
+		"at": "2026-12-04"
+	},
+	"die-schiffbruechigen-der-jonathan": {
+		"hash": "efc6d4afeb9e",
+		"at": "2026-12-04"
+	},
+	"die-schule-der-robinsons": {
+		"hash": "a1c1677967ec",
+		"at": "2026-12-04"
+	},
+	"die-stadt-unter-der-erde": {
+		"hash": "a819d55370b8",
+		"at": "2026-12-04"
+	},
+	"ein-drama-in-den-lueften": {
+		"hash": "ceff3c27dd0d",
+		"at": "2026-12-04"
+	},
+	"ein-drama-in-livland": {
+		"hash": "670c908ce2db",
+		"at": "2026-12-04"
+	},
+	"ein-drama-in-mexiko": {
+		"hash": "a591fdca309d",
+		"at": "2026-12-04"
+	},
+	"ein-kapitaen-von-15-jahren": {
+		"hash": "46ff623444df",
+		"at": "2026-12-04"
+	},
+	"ein-lotterie-los": {
+		"hash": "85c2d5327754",
+		"at": "2026-12-04"
+	},
+	"ein-priester-im-jahre-1839": {
+		"hash": "a2de9bf44cf4",
+		"at": "2026-12-04"
+	},
+	"ein-tag-aus-dem-leben-eines-journalisten-im-jahre-2889": {
+		"hash": "b498196f38fa",
+		"at": "2026-12-04"
+	},
+	"eine-ideale-stadt": {
+		"hash": "35e35e9d0ea9",
+		"at": "2026-12-04"
+	},
+	"eine-idee-des-dr-ox": {
+		"hash": "375e9013f322",
+		"at": "2026-12-04"
+	},
+	"eine-schwimmende-stadt": {
+		"hash": "b50af206fc77",
+		"at": "2026-12-04"
+	},
+	"gil-braltar": {
+		"hash": "b2fc499c8f3e",
+		"at": "2026-12-04"
+	},
+	"eine-ueberwinterung-im-eis": {
+		"hash": "bb689b1a8e0c",
+		"at": "2026-12-04"
+	},
+	"familie-raton-und-ihre-abenteuer": {
+		"hash": "782d851b292e",
+		"at": "2026-12-04"
+	},
+	"frritt-flacc": {
+		"hash": "65f8168d755d",
+		"at": "2026-12-04"
+	},
+	"fuenf-wochen-im-ballon": {
+		"hash": "1684c3778129",
+		"at": "2026-12-04"
+	},
+	"gestern-und-morgen": {
+		"hash": "7d7e3f1e60a3",
+		"at": "2026-12-04"
+	},
+	"hektor-servadacs-weltraumreise": {
+		"hash": "27ed1cef1ae1",
+		"at": "2026-12-04"
+	},
+	"martin-paz": {
+		"hash": "ee0115c0c55d",
+		"at": "2026-12-04"
+	},
+	"herr-dis-und-fraeulein-es": {
+		"hash": "acd1362e2e81",
+		"at": "2026-12-04"
+	},
+	"mathias-sandorf": {
+		"hash": "5c215b00b296",
+		"at": "2026-12-04"
+	},
+	"jededias-jamet-oder-die-geschichte-einer-erbschaft": {
+		"hash": "023b23db0f50",
+		"at": "2026-12-04"
+	},
+	"kein-durcheinander": {
+		"hash": "16a510fbfd75",
+		"at": "2026-12-04"
+	},
+	"keraban-der-starrkopf": {
+		"hash": "b21005e7e476",
+		"at": "2026-12-04"
+	},
+	"mistress-branican": {
+		"hash": "96bffe4518d0",
+		"at": "2026-12-04"
+	},
+	"meister-antifers-wunderbare-abenteuer": {
+		"hash": "7ad19ab1f8ee",
+		"at": "2026-12-04"
+	},
+	"pierre-jean": {
+		"hash": "ce57fa90e090",
+		"at": "2026-12-04"
+	},
+	"meister-zacharius": {
+		"hash": "07314d3a69b1",
+		"at": "2026-12-04"
+	},
+	"michael-strogoff": {
+		"hash": "937047ce9a43",
+		"at": "2026-12-04"
+	},
+	"nord-gegen-sued": {
+		"hash": "be5e6d6f0234",
+		"at": "2026-12-04"
+	},
+	"onkel-robinson-fragment": {
+		"hash": "fa011600e253",
+		"at": "2026-12-04"
+	},
+	"paris-im-20-jahrhundert": {
+		"hash": "9bd6fbf89e36",
+		"at": "2026-12-04"
+	},
+	"reise-mit-hindernissen-nach-england-und-schottland": {
+		"hash": "a2dd43362af5",
+		"at": "2026-12-04"
+	},
+	"reise-nach-dem-mittelpunkt-der-erde": {
+		"hash": "5d3c385fb69e",
+		"at": "2026-12-04"
+	},
+	"san-carlos": {
+		"hash": "f18d850501ad",
+		"at": "2026-12-04"
+	},
+	"reise-um-den-mond": {
+		"hash": "6a4998c3a577",
+		"at": "2026-12-04"
+	},
+	"reise-um-die-welt-in-80-tagen": {
+		"hash": "c40fca9fc962",
+		"at": "2026-12-04"
+	},
+	"reisestipendien": {
+		"hash": "9563c78f2832",
+		"at": "2026-12-04"
+	},
+	"robur-der-sieger": {
+		"hash": "e2a65f05d500",
+		"at": "2026-12-04"
+	},
+	"von-der-erde-zum-mond": {
+		"hash": "a05fb8431070",
+		"at": "2026-12-04"
+	},
+	"vor-der-flagge-des-vaterlandes": {
+		"hash": "1c8946af1254",
+		"at": "2026-12-04"
+	},
+	"wilhelm-storitz-geheimnis": {
+		"hash": "c1dc2c73965c",
+		"at": "2026-12-04"
+	},
+	"zwanzigtausend-meilen-unter-den-meeren": {
+		"hash": "519618858ab6",
+		"at": "2026-12-04"
+	},
+	"zwei-jahre-ferien": {
+		"hash": "c0c72359f412",
+		"at": "2026-12-04"
 	}
 }

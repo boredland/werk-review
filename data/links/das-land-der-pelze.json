@@ -1,0 +1,25 @@
+[
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/le-pays-des-fourrures-de-jules-verne-0712/",
+		"label": "Pays des fourrures",
+		"librivox_id": "974"
+	},
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/jules-verne/books/das-land-der-pelze-band-1",
+		"label": "Das Land der Pelze"
+	},
+	{
+		"source": "Internet Archive",
+		"format": "Volltext / Download",
+		"url": "https://archive.org/details/bub_gb_SmQzAQAAMAAJ",
+		"label": "Das Land der Pelze zwei Theile",
+		"formats": [
+			"EPUB",
+			"Text PDF"
+		]
+	}
+]

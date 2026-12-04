@@ -1,0 +1,15 @@
+[
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/der-chancellor-by-jules-verne/",
+		"label": "Chancellor",
+		"librivox_id": "2620"
+	},
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/jules-verne/books/der-chancellor/",
+		"label": "Der Chancellor"
+	}
+]

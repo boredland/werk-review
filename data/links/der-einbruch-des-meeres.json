@@ -1,0 +1,18 @@
+[
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/jules-verne/books/der-einbruch-des-meeres/",
+		"label": "Der Einbruch des Meeres"
+	},
+	{
+		"source": "Internet Archive",
+		"format": "Volltext / Download",
+		"url": "https://archive.org/details/bub_gb_-GczAQAAMAAJ",
+		"label": "Der Einbruch des Meeres",
+		"formats": [
+			"EPUB",
+			"Text PDF"
+		]
+	}
+]

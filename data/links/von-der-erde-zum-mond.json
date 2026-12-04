@@ -1,0 +1,14 @@
+[
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/jules-verne/books/von-der-erde-zum-mond/",
+		"label": "Von der Erde zum Mond"
+	},
+	{
+		"source": "Internet Archive",
+		"format": "Verfilmung",
+		"url": "https://archive.org/details/1979.-von-der-erde-zum-mond",
+		"label": "1979. Von der Erde zum Mond"
+	}
+]

@@ -1,0 +1,19 @@
+{
+	"id": "caesar-cascabel",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Cäsar Cascabel",
+	"slug": "caesar-cascabel",
+	"aliases": [
+		"César Cascabel"
+	],
+	"year": 1890,
+	"year_display": "1890",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der Artist Cäsar Cascabel will mit Familie und Zirkuswagen aus Kalifornien nach Frankreich zurückkehren, doch seine gestohlene Geldkassette zwingt ihn auf einen abenteuerlichen Umweg über Alaska und die zugefrorene Beringstraße. Während die Truppe in Sibirien ihre Vorstellungen gibt, hängt der älteste Sohn Jean sein Herz an die Indianerin Kayette, und hinter der Familie ziehen Geheimagenten und Sträflinge her. Ob sie je Paris sehen, hängt an einem Grafen, der inkognito durch Russland flieht.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

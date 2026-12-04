@@ -1,0 +1,19 @@
+{
+	"id": "die-eissphinx",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Die Eissphinx",
+	"slug": "die-eissphinx",
+	"aliases": [
+		"Le sphinx des glaces"
+	],
+	"year": 1897,
+	"year_display": "1897",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der Naturforscher Jeorling schließt sich Kapitän Len Guy an, der das Polarmeer durchkreuzt, um seinen Bruder William zu finden, der auf dem Schiff „Jane\" im ewigen Eis verschollen ist. An Bord sitzt auch der schweigsame Dirk Peters, der einzige Überlebende der schrecklichen Reise, die Edgar Allan Poe in „Die Abenteuer Arthur Gordon Pym\" schilderte. Je weiter der Kapitän nach Süden vordringt, desto mehr wird aus der Suchaktion eine Jagd nach der Wahrheit über eine Insel, auf der die Toten nicht das Schlimmste sind.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

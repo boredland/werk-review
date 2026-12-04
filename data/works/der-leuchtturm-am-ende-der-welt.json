@@ -1,0 +1,19 @@
+{
+	"id": "der-leuchtturm-am-ende-der-welt",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Der Leuchtturm am Ende der Welt (Co-Autor: Michel Verne)",
+	"slug": "der-leuchtturm-am-ende-der-welt",
+	"aliases": [
+		"Le Phare du bout du monde"
+	],
+	"year": null,
+	"year_display": "posthum veröffentlicht",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Am äußersten Süden Amerikas wird auf der einsamen Insel vor Kap Hoorn ein neuer Leuchtturm entzündet, dessen drei Wärter nicht ahnen, dass die Insel ein Versteck der Seeräuber um Kongre ist. Der Wärter Vasquez muss mit ansehen, wie seine Kameraden von den Piraten ermordet werden, und flieht in das Innere der Insel, während das erloschene Leuchtfeuer ein weiteres Schiff in den Tod zwingt. Mit dem einzigen Überlebenden dieses Unglücks schwört Vasquez Rache, doch gegen Kongre und seine Bande haben zwei Männer auf einer Insel nicht viel mehr als eine kleine Kanone.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

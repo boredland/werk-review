@@ -1,0 +1,19 @@
+{
+	"id": "fuenf-wochen-im-ballon",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Fünf Wochen im Ballon",
+	"slug": "fuenf-wochen-im-ballon",
+	"aliases": [
+		"Cinq semaines en ballon"
+	],
+	"year": 1863,
+	"year_display": "1863",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der unerschrockene Geograph Dr. Samuel Fergusson wagt zusammen mit dem Jäger Dick Kennedy und dem Diener Joe eine Überquerung Afrikas, die vor ihm noch niemand geschafft hat. Im Ballon „Victoria\" treiben sie über Wüsten, Königreiche und Kannibalenlande, immer auf der Grenze zwischen Entdeckung und Katastrophe. Doch je weiter sie vordringen, desto mehr fragt sich, ob der Ballon genug Gas hat, um sie lebend wieder zurückzubringen.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

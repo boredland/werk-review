@@ -1,0 +1,14 @@
+[
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/jules-verne/books/herr-der-welt/",
+		"label": "Der Herr der Welt"
+	},
+	{
+		"source": "Internet Archive",
+		"format": "Verfilmung",
+		"url": "https://archive.org/details/1976.-der-herr-der-welt",
+		"label": "1976. Der Herr der Welt"
+	}
+]

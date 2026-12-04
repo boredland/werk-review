@@ -1,0 +1,19 @@
+{
+	"id": "ein-lotterie-los",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Ein Lotterie-Los",
+	"slug": "ein-lotterie-los",
+	"aliases": [
+		"Un billet de loterie"
+	],
+	"year": 1886,
+	"year_display": "1886",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "In Norwegen wartet die junge Hulda Hansen auf die Rückkehr ihres Verlobten, des Matrosen Ole Kamp, doch statt Briefen kommt nur ein Gerücht: Sein Schiff „Viking\" ist untergegangen. Als Wrackteile der „Viking\" ans Ufer treiben, findet Hulda in einem Fass ein Lotterie-Los mit Oles Nummer, und ihre Familie setzt alles auf dieses eine Blatt. Ist es ein Denkmal für einen Toten oder, wie Hulda glaubt, ein Zeichen, dass Ole noch lebt?",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

@@ -1,0 +1,19 @@
+{
+	"id": "frritt-flacc",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Frritt Flacc",
+	"slug": "frritt-flacc",
+	"aliases": [
+		"Frritt-Flacc"
+	],
+	"year": 1886,
+	"year_display": "1886",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "In der kleinen Stadt Luktrop praktiziert der Arzt Dr. Trifulgas, der nur noch das Gold seiner Patienten heilt, und vor der Tür des armen, sterbenden Brezelbäckers Vort Kartif kehrt er einfach um. In jener Nacht treibt ein furchtbares Gewitter, das „Frritt-Flacc\", den Doktor in eine Vision, in der er selbst zum Armen wird, den niemand aufsuchen will. Was er dort an seinem eigenen Krankenbett erfährt, könnte ihn erwachen lassen, wenn er nicht längst zu tief gerufen hat.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

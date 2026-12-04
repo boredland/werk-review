@@ -1,0 +1,19 @@
+{
+	"id": "zwanzigtausend-meilen-unter-den-meeren",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Zwanzigtausend Meilen unter den Meeren",
+	"slug": "zwanzigtausend-meilen-unter-den-meeren",
+	"aliases": [
+		"Vingt mille lieues sous les mers / 20000 Meilen unter den Meeren / Zwanzigtausend Meilen unter dem Meer / 20000 Meilen unter dem Meer / 20.000 Meilen unter dem Meer / Zwanzigtausend Meilen unterm Meer / 20000 Meilen unterm Meer / 20000 Meilen unter Meern / Zwanzigtausend Meilen unter Meer / Eine Weltreise unter dem Meer"
+	],
+	"year": 1870,
+	"year_display": "1870",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Professor Pierre Aronnax, sein Diener Conseil und der Harpunier Ned Land werden auf einem Seeungeheuer gefangen, das sich als das Unterseeboot „Nautilus\" des geheimnisvollen Kapitän Nemo entpuppt. Unter den Ozeanen erleben sie Wunder und Gefahren, von Unterwasserkriegen bis zum Riesenkraken, während Nemo den Zorn der Weltmächte auf sich zieht. Doch was hat Nemo mit der Welt an Land vor, und wie lange wird er die drei freiwillig am Leben lassen?",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

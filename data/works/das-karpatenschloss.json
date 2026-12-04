@@ -1,0 +1,19 @@
+{
+	"id": "das-karpatenschloss",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Das Karpatenschloss",
+	"slug": "das-karpatenschloss",
+	"aliases": [
+		"Le Château des Carpathes"
+	],
+	"year": 1892,
+	"year_display": "1892",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der Graf Franz de Télek kehrt nach Jahren der Wanderschaft in seine transsilvanische Heimat zurück, um das geheimnisvolle Schloss des Barons Görz zu betreten, von dem die Dorfbewohner sagen, es sei bewohnt vom Geist einer toten Sängerin. Aus den Ruinen ertönt die Stimme der wunderschönen Stilla, in die Franz einst verliebt war und die er für verloren hielt. Was Franz dort in der Nacht vorfindet, ist weder Gespenst noch Vorstellung, sondern ein Wunder der Technik mit einem gebrochenen Herzen in der Mitte.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

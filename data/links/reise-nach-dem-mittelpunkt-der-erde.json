@@ -1,0 +1,15 @@
+[
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/voyage-au-centre-de-la-terre-by-jules-verne-1210/",
+		"label": "Voyage au centre de la terre",
+		"librivox_id": "2432"
+	},
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/jules-verne/books/reise-nach-dem-mittelpunkt-der-erde/",
+		"label": "Reise nach dem Mittelpunkt der Erde"
+	}
+]

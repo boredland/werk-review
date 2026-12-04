@@ -1,0 +1,21 @@
+{
+	"id": "familie-raton-und-ihre-abenteuer",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Familie Raton und ihre Abenteuer",
+	"slug": "familie-raton-und-ihre-abenteuer",
+	"aliases": [
+		"Aventures de la famille Raton. Conte de fées / Die Rattenfamilie"
+	],
+	"year": 1891,
+	"year_display": "1891",
+	"parent_slugs": [
+		"gestern-und-morgen"
+	],
+	"fortsetzung_von_ids": [],
+	"plot": "In Vernes Kunstmärchen durchläuft die große Rattenfamilie Raton, angeführt vom gichtkranken, misanthropischen und „philosophischen\" Vater Raton, auf dem Weg zum Menschwerden eine Kette von Tierverwandlungen. Gute Feen fördern die Seelenwanderung, doch böse Zauberer wollen sie umkehren, und die Familie stolpert von Abenteuer zu Abenteuer, die bei genauerem Hinsehen seltsam vertraut wirken. Denn hinter dem griesgrämlichen Vater Raton verbirgt sich ausgerechnet der alte Verne selbst, der hier eine schalkhafte Bilanz seines Lebens zieht.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

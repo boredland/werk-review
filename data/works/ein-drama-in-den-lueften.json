@@ -1,0 +1,19 @@
+{
+	"id": "ein-drama-in-den-lueften",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Ein Drama in den Lüften",
+	"slug": "ein-drama-in-den-lueften",
+	"aliases": [
+		"Un voyage en ballon / Un drame dans les airs"
+	],
+	"year": 1851,
+	"year_display": "1851",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Kaum hat der Erzähler seinen Ballon in die Lüfte gebracht, springt ihm ein Fremder in die Gondel, der nur ein Ziel hat: höher, immer höher, koste es beide Leben. Während die Gondel aufsteigt, erzählt der Unheimliche die Geschichte der Ballonfahrt und mit ihr die Geschichte eines Aeronauten, der seinen Begleiter ins Leere stieß. Dann begreift der Erzähler, wen er da in der Gondel hat, und dass der einzige Retter der seinige sein muss.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

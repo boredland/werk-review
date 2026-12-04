@@ -1,0 +1,19 @@
+{
+	"id": "der-einbruch-des-meeres",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Der Einbruch des Meeres",
+	"slug": "der-einbruch-des-meeres",
+	"aliases": [
+		"L’Invasion de la mer"
+	],
+	"year": 1905,
+	"year_display": "1905",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Auf den Plänen des Franzosen Roudaire aufbauend will die Kolonialmacht die Sahara mit einem hundert Kilometer langen Kanal in ein Binnenmeer verwandeln, das die Wüste fruchtbar machen soll. Der Tuareg Hadjar, aus dem Gefängnis von Gabès befreit, fürchtet nicht den Ingenieur, sondern das Versprechen, das mit dem Wasser kommt, und sammelt die Stämme gegen das Projekt. Während die Bagger sich durch die Senke fressen, wird klar: Nicht die Technik entscheidet, sondern die Frage, wem das Meer gehört.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

@@ -1,0 +1,19 @@
+{
+	"id": "gil-braltar",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Gil Braltar",
+	"slug": "gil-braltar",
+	"aliases": [
+		"Gil Braltar"
+	],
+	"year": 1887,
+	"year_display": "1887",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der Fels von Gibraltar gilt als uneinnehmbar, doch der spanische Bandit Gil Braltar findet einen Weg, den kein General je bedacht hat: Er führt die Affen des Rocks als Sturmtruppe an, in Uniformen, die kein Engländer ernst nehmen dürfte. Während die Garnison über eine Meute lacht, wird aus dem Scherz eine Belagerung, die tatsächlich zu gelingen droht. Am Ende jedoch rettet die englische Seite ihre Festung mit einem Trick, der noch absurder ist als der Angriff.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

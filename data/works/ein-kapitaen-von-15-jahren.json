@@ -1,0 +1,19 @@
+{
+	"id": "ein-kapitaen-von-15-jahren",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Ein Kapitän von 15 Jahren",
+	"slug": "ein-kapitaen-von-15-jahren",
+	"aliases": [
+		"Un capitaine de quinze ans"
+	],
+	"year": 1878,
+	"year_display": "1878",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Nach dem Tod der Offiziere muss der fünfzehnjährige Dick Sand die Brigg „Pilgrim\" über den Pazifik lenken, an Bord die verwitwete Mrs. Weldon und ihr kleiner Sohn. Doch der Verräter Negoro, ein entflohener Sträfling, verdreht die Navigation so geschickt, dass das Schiff statt nach Südamerika an die afrikanische Küste steuert, direkt ins Land der Sklavenjäger. Um Mrs. Weldon zu retten, muss Dick erwachsen werden, schneller als jede Jugend es erlaubt.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

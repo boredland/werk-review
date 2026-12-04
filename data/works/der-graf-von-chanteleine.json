@@ -1,0 +1,19 @@
+{
+	"id": "der-graf-von-chanteleine",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Der Graf von Chanteleine",
+	"slug": "der-graf-von-chanteleine",
+	"aliases": [
+		"Le Comte de Chanteleine"
+	],
+	"year": 1864,
+	"year_display": "1864",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Im Aufstand der Vendée kämpft der königstreue Graf Humbert de Chanteleine mit seinem treuen Diener Kernan gegen die Jakobiner, während sein entlassener Dieb Karval zum glühendsten Revolutionär aufsteigt und das Schloss des Grafen in ein Blutbad verwandelt. Der Ritter Henry de Tregolane kommt zu spät, um seine Schwester zu retten, kann aber die junge Marie in Sicherheit bringen, und der Graf taucht als getarnter Priester unter dem Schutz der Bauern unter. Doch Karval gibt die Jagd nicht auf, und die Trauung von Marie und Henry wird zum Moment, in dem alles auf einer Guillotine entscheidet.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

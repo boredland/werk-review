@@ -1,0 +1,19 @@
+{
+	"id": "meister-antifers-wunderbare-abenteuer",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Meister Antifers wunderbare Abenteuer",
+	"slug": "meister-antifers-wunderbare-abenteuer",
+	"aliases": [
+		"Mirifiques Aventures de Maître Antifer"
+	],
+	"year": 1894,
+	"year_display": "1894",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der griesgrämige Breton Pierre Servan Malo, genannt Antifer, erbt von seinem Vater ein Dokument des verstorbenen Kamylk-Paschas, das die Breitengrade einer Insel mit einem versteckten Schatz verrät, nicht aber die Längengrade. Um den Längengrad zu erfahren, muss Antifer mit seinem Neffen Juhel und dem Notar Ben-Omar die Welt umrunden, während der ruchlose Saouk, letzter Erbe des Paschas, ihnen an den Fersen klebt. Jede neue Insel verspricht Reichtum und entpuppt sich als nächster Umweg, bis Antifer begreift, dass der Schatz ihn selbst am meisten kostet.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

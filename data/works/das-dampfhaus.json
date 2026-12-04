@@ -1,0 +1,19 @@
+{
+	"id": "das-dampfhaus",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Das Dampfhaus",
+	"slug": "das-dampfhaus",
+	"aliases": [
+		"La Maison à vapeur"
+	],
+	"year": 1880,
+	"year_display": "1880",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Colonel Edward Munro reist mit einer ungewöhnlichen Karawane durch Indien: Ein Zug von dampfgetriebenen Riesen-Elefanten zieht eine ganze Wohnstadt durch den Dschungel. Doch die Reise ist eine Falle, denn der Colonel ahnt nicht, dass sein alter Todfeind, der berüchtigte Nana Sahib, der vor Jahren als tot galt, noch lebt und auf Rache sinnt. Aus dem Wunderwerk der Technik wird ein rollendes Verlies mit der Vergangenheit an der Zugstange.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

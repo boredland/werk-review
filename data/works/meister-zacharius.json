@@ -1,0 +1,19 @@
+{
+	"id": "meister-zacharius",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Meister Zacharius",
+	"slug": "meister-zacharius",
+	"aliases": [
+		"Maitre Zacharius ou l’Horloger qui a perdu son ame"
+	],
+	"year": 1851,
+	"year_display": "1851",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der alte Genfer Uhrmachermeister Zacharius, stolz auf seine Werke wie kein anderer, muss erkennen, dass seine Uhren eine nach der anderen stehen bleiben, und mit jeder Uhr stirbt ein Stück seiner Seele. Seine Tochter Gérande und der junge Uhrmacher Aubert sehen ihn verzweifeln, doch Zacharius hört auf eine Stimme, die ihm Läuterung und Verdammnis zugleich verspricht: Er sei nur so unsterblich, wie seine Uhren laufen. Am Ende wartet ein letztes Uhrwerk auf ihn, das niemand aufziehen darf.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

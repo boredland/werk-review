@@ -1,0 +1,19 @@
+{
+	"id": "nord-gegen-sued",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Nord gegen Süd",
+	"slug": "nord-gegen-sued",
+	"aliases": [
+		"Nord contre Sud"
+	],
+	"year": 1887,
+	"year_display": "1887",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der wohlhabende Plantagenbesitzer James Burbank aus Florida hält nichts von der Sklaverei und bringt damit den grausamen Gauner Texar gegen sich auf, der die Südstaatler hinter sich versammelt. Als der Bürgerkrieg ausbricht, brennt Texars Hass auf Burbanks Haus und entführt die junge Zermah, eine Freigelassene der Familie. Während die Armee des Nordens vorrückt, kämpft Burbank nicht nur um sein Eigentum, sondern um das Leben jener, die er befreit hat.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

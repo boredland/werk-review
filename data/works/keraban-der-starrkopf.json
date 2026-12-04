@@ -1,0 +1,19 @@
+{
+	"id": "keraban-der-starrkopf",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Keraban der Starrkopf",
+	"slug": "keraban-der-starrkopf",
+	"aliases": [
+		"Keraban-le-têtu"
+	],
+	"year": 1883,
+	"year_display": "1883",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der hartköpfige ottomanische Kaufmann Keraban weigert sich, die Zehn-Paras-Steuer für die Überfahrt über den Bosporus zu zahlen, und ist damit seines Glückes Schmied: Um die Hochzeit seiner Nichte zu ermöglichen, muss er das Schwarze Meer komplett umrunden. Mit einem holländischen Reisenden, dessen Bedienten und einem störrischen Esel beginnt eine Odyssee durch Rusland, Rumelien und das Grenzenlose zwischen Feindschaft und Satzung. Doch auf der anderen Seite wartet ein Vetter, der nur auf Kerabans Scheitern lauert.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

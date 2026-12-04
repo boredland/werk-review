@@ -1,0 +1,17 @@
+{
+	"id": "martin-paz",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Martin Paz",
+	"slug": "martin-paz",
+	"aliases": [],
+	"year": 1852,
+	"year_display": "1852",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "In Lima liebt der junge Indianerfürst Martin Paz die schöne Sarah, die Tochter eines reichen Juden, die einem anderen versprochen ist, und bezahlt diese Liebe mit dem Exil aus seiner Heimat. Da kocht der Aufstand der Indios unter der Stadt, und Martin Paz wird in einen Kampf um Lima hineingezogen, in dem Verblendung, Verrat und eine buchstäblich unterirdische Welt aufeinanderprallen. Am Ende bleibt ihm nur ein Sprung ins Meer, und ob er ihn gemeinsam mit Sarah wagt, hängt an einer einzigen Sekunde.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

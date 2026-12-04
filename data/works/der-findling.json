@@ -1,0 +1,19 @@
+{
+	"id": "der-findling",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Der Findling",
+	"slug": "der-findling",
+	"aliases": [
+		"P’tit-bonhomm"
+	],
+	"year": 1893,
+	"year_display": "1893",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der kleine Findeljunge, den alle nur „P'tit-bonhomme\" nennen, wird in Irland von einem Marionettenspieler missbraucht und danach von einer Waisenschule verschlissen, bis ihn die Bäuerin McCarthy als ihren eigenen aufnimmt. Als die Familie gewaltsam vom Hof vertrieben wird, geht der Junge mit einem geretteten Landstreicherkind namens Bob auf Wanderschaft und träumt davon, einmal ein großer Kaufmann zu werden. Aus der Not der Straßen Dublins baut er sich ein Bazar auf, doch was er dort wiederfindet, ist keine Ware, sondern die Familie, die ihn einst aufgenommen hat.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

@@ -1,0 +1,19 @@
+{
+	"id": "reise-um-die-welt-in-80-tagen",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Reise um die Welt in 80 Tagen",
+	"slug": "reise-um-die-welt-in-80-tagen",
+	"aliases": [
+		"Le tour du monde en quatre-vingts jours / Reise um die Welt in achtzig Tagen / In achtzig Tagen um die Welt / Reise um die Erde in 80 Tagen / In achtzig Tagen um die Erde"
+	],
+	"year": 1873,
+	"year_display": "1873",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der pedantische Gentleman Phileas Fogg wagt eine Wette, die ihm seinen ganzen Besitz kosten kann: In 80 Tagen will er die Erde umrunden, mit seinem witzigen Diener Passepartout an der Seite. Doch Inspektor Fix heftet sich als vermeintlicher Bankräuber an seine Fersen, und die Rettung der schönen Aouda wirft den Zeitplan über den Haufen. Ob Fogg am Ende in London eine Sekunde zu spät oder zu früh eintrifft, bleibt bis zur letzten Minute ungewiss.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

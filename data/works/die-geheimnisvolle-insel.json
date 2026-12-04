@@ -1,0 +1,19 @@
+{
+	"id": "die-geheimnisvolle-insel",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Die geheimnisvolle Insel",
+	"slug": "die-geheimnisvolle-insel",
+	"aliases": [
+		"L' île mystérieuse"
+	],
+	"year": 1874,
+	"year_display": "1874-1875",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Nach der Ballonflucht aus dem Belagerungs-Lee stranden der Ingenieur Cyrus Smith und seine Gefährten auf einer rätselhaften Insel im Stillen Ozean, aus der sie sich mit Erfindergeist eine neue Heimat bauen. Doch immer wieder taucht Spur um Spur eines unsichtbaren Wohltäters auf, der sie schützt und lenkt. Wer wohnt hier verborgen, und was verbindet ihn mit dem Schrecken eines Kapitäns, der einst die Meere beherrschte?",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

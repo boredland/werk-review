@@ -1,0 +1,15 @@
+[
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/keraban-le-tetu-by-jules-verne_1001/",
+		"label": "Kéraban-le-têtu",
+		"librivox_id": "2339"
+	},
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/jules-verne/books/ein-drama-in-den-lueften/",
+		"label": "Ein Drama in den Lüften"
+	}
+]

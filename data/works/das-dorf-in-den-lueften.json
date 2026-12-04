@@ -1,0 +1,19 @@
+{
+	"id": "das-dorf-in-den-lueften",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Das Dorf in den Lüften",
+	"slug": "das-dorf-in-den-lueften",
+	"aliases": [
+		"Le Village aérien"
+	],
+	"year": 1901,
+	"year_display": "1901",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der Amerikaner John Cort und sein Freund Max Huber folgen den Spuren des verschwundenen Forschers Dr. Johausen tief in Zentralafrika, wo sie von Kannibalen verfolgt werden und in den Wipfeln eines gigantischen Baumes ein Dorf entdecken, das in den Lüften schwebt. Dort leben Menschen, die niemals den Boden berühren und einen alten Traum verborgen halten, den Johausen längst erfasst hat. Aber der Baum hat auch einen König, und dessen Botschaft lautet: Wer den Boden betritt, stirbt.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

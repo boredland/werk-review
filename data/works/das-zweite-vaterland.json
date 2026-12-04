@@ -1,0 +1,19 @@
+{
+	"id": "das-zweite-vaterland",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Das zweite Vaterland",
+	"slug": "das-zweite-vaterland",
+	"aliases": [
+		"Seconde Patrie"
+	],
+	"year": 1900,
+	"year_display": "1900",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "ehn Jahre nach der Schiffbruchzeit der Familie Zermatt auf ihrer Insel wächst eine neue Generation heran, und der junge Fritz Zermatt ist längst zur Kraft des kleinen Reiches geworden. Da treiben die Überlebenden eines Schiffsunglücks ans Ufer, unter ihnen die junge Jenny Montrose, deren Ankunft die Inselbewohner vor die Frage stellt: Bleiben oder gehen? Doch während Fritz und Jenny einander entdecken, entdecken auch Fremde die Insel, und das zweite Vaterland steht plötzlich zum Verkauf.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

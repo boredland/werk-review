@@ -1,0 +1,16 @@
+[
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/zwanzigtausend-meilen-unterm-meer/",
+		"label": "20.000 Meilen unter dem Meer",
+		"librivox_id": "1614"
+	},
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/20000-lieues-sous-les-mers-by-jules-verne/",
+		"label": "Vingt mille lieues sous les mers",
+		"librivox_id": "3103"
+	}
+]

@@ -1,0 +1,19 @@
+{
+	"id": "michael-strogoff",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Michael Strogoff",
+	"slug": "michael-strogoff",
+	"aliases": [
+		"Michel Strogoff / Der Kurier des Zaren"
+	],
+	"year": 1876,
+	"year_display": "1876",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der junge Michael Strogoff trägt als Bote des Zaren eine Nachricht quer durch Sibirien, das von tatarischen Truppen überrannt wird. Unterwegs findet er in der盲seligen Nadia eine Gefährtin, doch sein Erzfeind Ogareff kennt seinen Auftrag und wartet mit einem Entsetzen, das Michael beinahe vernichtet. Um sein Ziel zu erreichen, muss er sich einem Schicksal stellen, das seinen Blick auf immer verändern könnte.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

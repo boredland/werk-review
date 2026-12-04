@@ -1,0 +1,21 @@
+{
+	"id": "herr-dis-und-fraeulein-es",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Herr Dis und Fräulein Es",
+	"slug": "herr-dis-und-fraeulein-es",
+	"aliases": [
+		"Monsieur Ré-dièze et Mademoiselle Mi-bémol"
+	],
+	"year": 1893,
+	"year_display": "1893",
+	"parent_slugs": [
+		"gestern-und-morgen"
+	],
+	"fortsetzung_von_ids": [],
+	"plot": "Die beiden Schweizer Chorkinder Dis und Es verdanken ihre Spitznamen einer seltsamen Gabe: Beide singen in exakt derselben Stimmlage, und ihre Harmonie im Chor von Kalfermatt lässt das Dorf erzittern. Doch der diabolische Organist Meister Effarane kann diese Eintracht nicht ertragen und verwandelt die beiden Kinder nächtens in ihren Träumen in Orgelpfeifen. Ob die beiden je wieder aus dem Instrument entkommen, liegt an einer Musik, die niemand aufspielen darf.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

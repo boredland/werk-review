@@ -1,0 +1,19 @@
+{
+	"id": "eine-ueberwinterung-im-eis",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Eine Überwinterung im Eis",
+	"slug": "eine-ueberwinterung-im-eis",
+	"aliases": [
+		"Un hivernage dans les glaces"
+	],
+	"year": 1855,
+	"year_display": "1855",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Im Hafen von Dünkirchen wartet der alte Schiffer Johann Cornbutte auf die Rückkehr der Brigg „Jeune-Hardie\", deren Kapitän sein Sohn Ludwig ist, und auf die Hochzeit des jungen Paares mit seiner Nichte Marie. Doch das Schiff zeigt die Trauerflagge: Ludwig ließ sich in einem Sturm mit einer Schaluppe zu einem Schiff in Not aussetzen und gilt seitdem als verschollen. Der alte Vater sticht mit Marie zur Suche ins Eismeer aus, doch an Bord lauert mit André Vasling jemand, der Maries Herz gewinnen will und ein Interesse daran hat, dass die Suche scheitert.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

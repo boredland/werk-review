@@ -1,0 +1,22 @@
+[
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/le-tour-du-monde-en-quatre-vingts-jours-by-jules-verne/",
+		"label": "Tour du monde en quatre-vingts jours",
+		"librivox_id": "486"
+	},
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/le-pays-des-fourrures-de-jules-verne-0712/",
+		"label": "Pays des fourrures",
+		"librivox_id": "974"
+	},
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/jules-verne/books/reise-um-die-erde-in-80-tagen",
+		"label": "Le tour du monde en quatre-vingts jours / Reise um die Welt in achtzig Tagen / In achtzig Tagen um die Welt / Reise um die Erde in 80 Tagen / In achtzig Tagen um die Erde"
+	}
+]

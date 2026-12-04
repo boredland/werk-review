@@ -1,0 +1,19 @@
+{
+	"id": "die-blockadebrecher",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Die Blockadebrecher",
+	"slug": "die-blockadebrecher",
+	"aliases": [
+		"Le forceurs de blocus"
+	],
+	"year": 1865,
+	"year_display": "1865",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der junge Kapitän James Playfair setzt sein schnelles Schiff „Dolphin\" zwischen die Geschütze der Nordstaatenflotte, um die Blockade von Charleston zu durchbrechen, versteckt an Bord die junge Miss Jenny Halliday und ein höchst eigenwilliges Ziel. Jenny sucht nichts Geringeres als ihren Vater, der hinter den Blockadelinien feststeckt, und kann nur auf einen Mann bauen, der schneller segelt als jede Kanonenkugel. Doch der schwerste Teil beginnt erst, wenn die „Dolphin\" wieder hinaus muss.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

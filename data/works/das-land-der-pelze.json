@@ -1,0 +1,19 @@
+{
+	"id": "das-land-der-pelze",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Das Land der Pelze",
+	"slug": "das-land-der-pelze",
+	"aliases": [
+		"Le Pays des fourrures"
+	],
+	"year": 1873,
+	"year_display": "1873",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Lieutenant Jasper Hobson soll für die Hudson-Bay-Gesellschaft im eisigen Norden Kanadas ein Fort am 70. Breitengrad errichten, begleitet von der mutigen Forscherin Paulina Barnett. Doch die Klippen am Kap Bathurst, auf dem das Fort steht, beginnen zu brechen, und die Natur zeigt sich unerbittlicher als jede Eisscholle. Was als triumphale Expedition begann, wird zum Kampf um einen Fleck Erde, der langsam auseinanderzubrechen droht.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

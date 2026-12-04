@@ -1,0 +1,19 @@
+{
+	"id": "die-gebrueder-kip",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Die Gebrüder Kip",
+	"slug": "die-gebrueder-kip",
+	"aliases": [
+		"Les Frères Kip"
+	],
+	"year": 1902,
+	"year_display": "1902",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Nach dem Mord an Kapitän Harry Gibson auf der „James Cook\" werden die unschuldigen niederländischen Brüder Karl und Pieter Kip verurteilt, während die wahren Täter, der Quartiermeister Flig Balt und der Matrose Vin Mod, als ehrbare Seeleute weitersegeln. Der Reeder Hawkins und der junge Nat Gibson, Sohn des Ermordeten, suchen nach Beweisen und stoßen auf eine Fotografie der Leiche, die ein Detail birgt, das alle Annahmen umwerfen könnte. Doch die Unschuldigen sitzen schon in der Strafkolonie, und die Zeit läuft gegen die Wahrheit.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

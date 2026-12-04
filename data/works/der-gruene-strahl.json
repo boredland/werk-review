@@ -1,0 +1,19 @@
+{
+	"id": "der-gruene-strahl",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Der grüne Strahl",
+	"slug": "der-gruene-strahl",
+	"aliases": [
+		"Le rayon vert / Das grüne Leuchten / Der grüne Blitz"
+	],
+	"year": 1882,
+	"year_display": "1882",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Die junge Schottin Helena Campbell weigert sich zu heiraten, solange sie das legendäre Phänomen des grünen Strahls bei Sonnenuntergang nicht mit eigenen Augen gesehen hat, und setzt mit ihren Vettern die Segel zu einer Schatzsuche über schottische Inseln. Doch der füllige Gelehrte Aristobulus Ursiclos, der ihr als Bräutigam zugedacht ist, hat nur wissenschaftliche Verachtung für das Wunder übrig, während der junge Maler Oliver Sinclair den Gegenpol bildet. Am Ende könnte genau das Naturereignis, das Helena sucht, ihr Herz in eine Richtung lenken, die niemand geplant hat.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

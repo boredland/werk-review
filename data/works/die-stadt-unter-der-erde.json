@@ -1,0 +1,19 @@
+{
+	"id": "die-stadt-unter-der-erde",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Die Stadt unter der Erde",
+	"slug": "die-stadt-unter-der-erde",
+	"aliases": [
+		"Les Indes noires / Schwarz-Indien"
+	],
+	"year": 1877,
+	"year_display": "1877",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der alternde Ingenieur James Starr kehrt auf eine Einladung hin in die stillgelegten Kohlegruben von Aberfoyle zurück, wo sein Freund Harry Ford auf geheimnisvolle Weise eine neue Kohleader entdeckt hat. In der Tiefe begegnen sie der jungen Nell, die scheinbar ihr ganzes Leben im Dunkeln verbracht hat und vor irgendetwas flieht. Aber in den Gängen haust noch jemand, der die Grube für sich beansprucht und die Eindringlinge mit Feuer und Finsternis vertreiben will.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

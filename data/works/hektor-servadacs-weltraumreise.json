@@ -1,0 +1,19 @@
+{
+	"id": "hektor-servadacs-weltraumreise",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Hektor Servadacs Weltraumreise",
+	"slug": "hektor-servadacs-weltraumreise",
+	"aliases": [
+		"Hector Servadac / Reise durch die Sonnenwelt / Hector Servadac's Abenteuer / Reise durch das Sonnensystem"
+	],
+	"year": 1877,
+	"year_display": "1877",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der französische Hauptmann Hector Servadac steht mit seinem Diener Ben-Zouf in Algerien, als ein Komet mit der Erde kollidiert und ein Stück von ihr mitreißt, auf dem Servadac samt einer Handvoll Gestrandeter lebt. Zusammen mit Graf Timascheff und anderen Irrsinnigen reist er durchs Sonnensystem, während der Komet „Gallia\" Kurs auf einen erneuten Zusammentrieb mit der Erde nimmt. Doch ob die „Gallia\" die Rettung bringt oder alle Bewohner für immer ins All entführt, wird sich erst im letzten Moment zeigen.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

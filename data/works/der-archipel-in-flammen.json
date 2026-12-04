@@ -1,0 +1,19 @@
+{
+	"id": "der-archipel-in-flammen",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Der Archipel in Flammen",
+	"slug": "der-archipel-in-flammen",
+	"aliases": [
+		"L’Archipel en feu"
+	],
+	"year": 1884,
+	"year_display": "1884",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der junge französische Marineoffizier Henry d'Albaret kämpft im griechischen Freiheitskampf und verliebt sich auf Korfu in Hadjine, die Tochter des Bankiers Elizundo. Doch der Bankier steht heimlich im Dienste des Seeräubers Sacratif und dessen Mittelsmann Nicolas Starkos, der Hadjine mit Erpressung an sich binden will. Henry wird zum Kapitän einer Korvette, die den Archipel von Piraten säubern soll, ohne zu ahnen, wie tief der Feind in sein eigenes Schicksal eingebettet ist.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

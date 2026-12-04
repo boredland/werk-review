@@ -1,0 +1,19 @@
+{
+	"id": "reisestipendien",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Reisestipendien",
+	"slug": "reisestipendien",
+	"aliases": [
+		"Bourses de voyage"
+	],
+	"year": 1903,
+	"year_display": "1903",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Neun junge Schüler der renommierten Antilian School in London, alle in der Karibik geboren, gewinnen ein Reisestipendium und brechen mit ihrem Betreuer Horatio Patterson zu einer Fahrt in ihre Heimatinseln auf. Doch ihr Schiff, die „Alert\", ist in die Hände des Piraten Harry Markel gefallen, der die Besatzung ermordet hat und als Kapitän verkleidet die Passagiere in der See versenken will. Nur der Matrose Will Mitz, der die Pläne zufällig belauscht, steht zwischen den Jungen und dem Abgrund.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

@@ -1,0 +1,17 @@
+{
+	"id": "pierre-jean",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Pierre-Jean",
+	"slug": "pierre-jean",
+	"aliases": [],
+	"year": 1850,
+	"year_display": "1850-1851",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Im berüchtigten Bagno von Toulon fristet der Sträfling Pierre-Jean sein Leben, verurteilt für einen Diebstahl zu einer Strafe, die kein Verhältnis zur Tat hat. Da erscheint der fremde Herr Bernadon in der Galere und verhilft Pierre-Jean mit einer Kühlheit zur Flucht, die keinen Rat einholt. Der Preis dieser Freiheit bleibt verborgen, bis klar wird, wofür der Wohlhabende tatsächlich ein Mordinstrument braucht.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

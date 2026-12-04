@@ -1,0 +1,19 @@
+{
+	"id": "das-reisebuero-thompson-co",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Das Reisebüro Thompson & Co (Co-Autor: Michel Verne)",
+	"slug": "das-reisebuero-thompson-co",
+	"aliases": [
+		"L’Agence Thompson and Co"
+	],
+	"year": null,
+	"year_display": "posthum veröffentlicht",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der mittellos junge Robert Morgand nimmt in London die Stelle als Reiseführer auf der „Seamew\" an, mit der das Reisebüro Thompson & Co eine bordeichige Schar von rund sechzig Touristen für ein Almosen zu den Azoren, nach Madeira und auf die Kanaren bringen will. Was als Schnäppchen-Kreuzfahrt beginnt, entpuppt sich unter der Führung des Pauschalfantasten Thompson als Kette aus Pannen, Betrug und Fehlkalkulation, die nur Robert mit Ausdauer und englischer Ironie zu kitten versucht. Doch mit jedem Hafen, den der Kapitän Pip verpasst, fragt man sich, ob dieses Unternehmen je einen einzigen zufriedenen Reisenden ans Land bringen wird.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

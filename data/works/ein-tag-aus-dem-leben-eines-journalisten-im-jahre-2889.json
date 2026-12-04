@@ -1,0 +1,21 @@
+{
+	"id": "ein-tag-aus-dem-leben-eines-journalisten-im-jahre-2889",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Ein Tag aus dem Leben eines Journalisten im Jahre 2889",
+	"slug": "ein-tag-aus-dem-leben-eines-journalisten-im-jahre-2889",
+	"aliases": [
+		"La journée d’un journaliste américain en 2889"
+	],
+	"year": 1891,
+	"year_display": "1891",
+	"parent_slugs": [
+		"gestern-und-morgen"
+	],
+	"fortsetzung_von_ids": [],
+	"plot": "Francis Bennett, Chef der gigantischen Zeitung „Earth Herald\" in Centropolis, dirigiert aus seinem Verlagspalast heraus die Nachrichtenlage der ganzen Welt, von den Reporterstatuen am Nordpol bis zur Direktberichterstattung vom Mars. Zwischen Spezialreportern, Telefonzeitungen und Maschinenreportagen erledigt er in einem einzigen Vormittag, was ein ganzes Jahrhundert vorher kaum schaffte, bis ihm einfällt, dass er seine Frau in Boston schon lange nicht mehr besucht hat. Am Abend steigt Bennett in sein Luftschiff zu ihr, und da ahnt man schon: Der nächste Headline-Coup wartet auf dem Roten Planeten.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

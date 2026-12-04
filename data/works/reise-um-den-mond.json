@@ -1,0 +1,19 @@
+{
+	"id": "reise-um-den-mond",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Reise um den Mond",
+	"slug": "reise-um-den-mond",
+	"aliases": [
+		"Autour de la lune"
+	],
+	"year": 1870,
+	"year_display": "1870",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Impey Barbicane, Michel Ardan und Kapitän Nicholl segeln in einer Kapsel dem Mond entgegen, bewaffnet nur mit Experimenten, Eitelkeiten und zwei Hunden. Doch ein unerwarteter Himmelskörper wirft ihre Bahn aus, und statt zu landen, kreisen die drei ins Ungewisse. Ob und wie sie je zur Erde zurückkehren, hängt an einer einzigen Entscheidung.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

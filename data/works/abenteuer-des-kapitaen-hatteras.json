@@ -1,0 +1,19 @@
+{
+	"id": "abenteuer-des-kapitaen-hatteras",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Abenteuer des Kapitän Hatteras",
+	"slug": "abenteuer-des-kapitaen-hatteras",
+	"aliases": [
+		"Voyages et Aventures du capitaine Hatteras"
+	],
+	"year": 1866,
+	"year_display": "1866",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Kapitän John Hatteras treibt nur ein Ziel: der erste Mensch am Nordpol. Mit seinem Arzt Dr. Clawbonny und einer Mannschaft voller Meuterei kämpft er sich durch Packeis, Hunger und Verrat nach Norden. Doch Hatteras verbirgt ein Geheimnis um seinen Namen, und je näher er dem Pol kommt, desto mehr droht ihm der Wahnsinn.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

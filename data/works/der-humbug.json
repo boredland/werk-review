@@ -1,0 +1,21 @@
+{
+	"id": "der-humbug",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Der Humbug",
+	"slug": "der-humbug",
+	"aliases": [
+		"Le Humbug"
+	],
+	"year": 1867,
+	"year_display": "1867",
+	"parent_slugs": [
+		"gestern-und-morgen"
+	],
+	"fortsetzung_von_ids": [],
+	"plot": "Der amerikanische Geschäftsmann Hopkins hat es zur Kunst erhoben, Sensationen in bare Münze zu verwandeln, und kündigt jetzt das Sensationsstück schlechthin an: ein fossiles Riesenskelett von zwölf Metern Höhe, das nur in seinen Schaustellungen zu bewundern sei. Doch kaum soll die Show losgehen, meldet Hopkins, wilde Tiere hätten das Skelett zerstört, und das ganze Wunderwerk zerplatzt wie eine Seifenblase. Was als Schwindel erscheint, ist längst ein kühler Aktienplan, und Hopkins wartet nur noch auf den Moment, in dem er verkaufen kann.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

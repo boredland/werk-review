@@ -1,0 +1,19 @@
+{
+	"id": "die-jangada",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Die Jangada",
+	"slug": "die-jangada",
+	"aliases": [
+		"La Jangada. Huit cents lieues sur l’Amazone / 800 lieues sur l'Amazone / 800 Meilen auf dem Amazonas / achthundert Meilen auf dem Amazonas / 800 Meilen auf dem Amazonenstrom / Achthundert Meilen auf dem Amazonenstrom"
+	],
+	"year": 1881,
+	"year_display": "1881",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der Gutsherr Joam Garral lässt eine gewaltige Floßstadt, eine Jangada, über den Amazonas treiben, um die Hochzeit seiner Tochter Minha mit Manoel zu feiern. Doch ein ruchloser Fremder namens Torres weiß um Joams Vergangenheit und erpresst ihn mit einem Schriftstück, das ihn als unschuldig Verurteilten entlarven könnte. Je näher das Floß dem Ende seiner Fahrt kommt, desto mehr entscheidet ein einziges Dokument über Ehre, Freiheit und das Leben von Joams ganzer Familie.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

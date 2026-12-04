@@ -1,0 +1,15 @@
+[
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/cinq-semaines-en-ballon-by-jules-verne/",
+		"label": "Cinq semaines en ballon",
+		"librivox_id": "1905"
+	},
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/jules-verne/books/fuenf-wochen-im-ballon/",
+		"label": "Fünf Wochen im Ballon"
+	}
+]

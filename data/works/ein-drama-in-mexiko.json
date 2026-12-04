@@ -1,0 +1,19 @@
+{
+	"id": "ein-drama-in-mexiko",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Ein Drama in Mexiko",
+	"slug": "ein-drama-in-mexiko",
+	"aliases": [
+		"Les premiers navires de la marine Mexicaine"
+	],
+	"year": 1851,
+	"year_display": "1851",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Auf den spanischen Kriegsschiffen „Asia\" und „Constanzia\" unter Kapitän Don Orteva bricht 1825 auf der Insel Guam eine Meuterei aus, angeführt vom Leutnant Martinez und dem Matrosen José, die die Schiffe dem jungen Staat Mexiko verkaufen wollen. Der Offiziersanwärter Pablo schwört mit seinem Kameraden Jacopo Rache für den ermordeten Kapitän und heftet sich an die Fersen der Meuterer, bis es auf dem Ritt nach Mexiko-Stadt zur Entscheidung kommt. Doch auf einer Brücke aus Lianen über einem Abgrund zeigt sich, was Rache über Liebe stellen kann.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

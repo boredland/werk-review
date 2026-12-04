@@ -1,0 +1,19 @@
+{
+	"id": "paris-im-20-jahrhundert",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Paris im 20. Jahrhundert",
+	"slug": "paris-im-20-jahrhundert",
+	"aliases": [
+		"Paris au 20e siècle"
+	],
+	"year": 1863,
+	"year_display": "1863",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der junge Michel Dufrénoy wächst in einem Paris des Jahres 1960 auf, in dem Maschinen, Banken und Technik alles beherrschen und die Poesie längst vergessen ist. Ausgerechnet er verliebt sich in eine junge Frau, die heimlich noch Verse dichtet, und träumt von einem Leben gegen den Strom der Zeit. Doch in einer Welt, die den menschlichen Geist abgeschafft hat, dürfte für einen Träumer kein Platz sein.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

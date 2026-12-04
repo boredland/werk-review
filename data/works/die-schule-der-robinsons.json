@@ -1,0 +1,19 @@
+{
+	"id": "die-schule-der-robinsons",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Die Schule der Robinsons",
+	"slug": "die-schule-der-robinsons",
+	"aliases": [
+		"L' école des Robinsons / Godfrey Morgan"
+	],
+	"year": 1882,
+	"year_display": "1882",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der verwöhnte Erbe Godfrey Morgan kauft sich auf der Jagd nach Abenteuern zusammen mit dem Professor T. Artelett eine Überfahrt, die in Schiffbruch endet: Die beiden stranden auf einer einsamen Insel, ohne jeglichen Verstand des Professors. Während Godfrey mühsam lernt, was ein echtes Leben verlangt, werden die beiden von einem Unbekannten beobachtet, der die Insel längst zu einem teuflischen Schulzimmer erklärt hat. Godfrey wird bald begreifen, dass der eigentliche Lehrplan nicht das Überleben, sondern sein eigenes Herz betrifft.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

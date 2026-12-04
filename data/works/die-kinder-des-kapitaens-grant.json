@@ -1,0 +1,19 @@
+{
+	"id": "die-kinder-des-kapitaens-grant",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Die Kinder des Kapitäns Grant",
+	"slug": "die-kinder-des-kapitaens-grant",
+	"aliases": [
+		"Les enfants du Capitaine Grant"
+	],
+	"year": 1867,
+	"year_display": "1867-1868",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Mary und Robert Grant finden eine Flaschenpost ihres verschollenen Vaters und bitten Lord Glenarvan um Hilfe, der sofort Kurs auf die vermutete Unfallstelle nimmt. An Bord sind auch der zerstreute Geograph Paganel und der rätselhafte Sträfling Ayrton, die die Expedition um Patagonien und Australien herum in immer neue Irrtümer stürzen. Doch erst als man die Botschaft neu liest, zeichnet sich ab, wo der Kapitän wirklich festsitzt.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

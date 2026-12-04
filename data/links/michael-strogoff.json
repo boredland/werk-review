@@ -1,0 +1,32 @@
+[
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/michael-strogoff-by-jules-verne/",
+		"label": "Michael Strogoff",
+		"librivox_id": "3306"
+	},
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/michael-strogoff-door-jules-verne/",
+		"label": "Michael Strogoff, de Koerier van den Czaar",
+		"librivox_id": "3544"
+	},
+	{
+		"source": "Internet Archive",
+		"format": "Volltext / Download",
+		"url": "https://archive.org/details/dercourierdescza34064gut",
+		"label": "Der Courier des Czaar (Michael Strogoff)",
+		"formats": [
+			"EPUB",
+			"Text PDF"
+		]
+	},
+	{
+		"source": "Internet Archive",
+		"format": "Verfilmung",
+		"url": "https://archive.org/details/1975.-michael-strogoff-der-kurier-des-zaren-teil-2",
+		"label": "1975. Michael Strogoff - Der Kurier des Zaren (Teil 2)"
+	}
+]

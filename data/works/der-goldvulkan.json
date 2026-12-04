@@ -1,0 +1,19 @@
+{
+	"id": "der-goldvulkan",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Der Goldvulkan (Co-Autor: Michel Verne)",
+	"slug": "der-goldvulkan",
+	"aliases": [
+		"Le Volcan d’or"
+	],
+	"year": null,
+	"year_display": "posthum veröffentlicht",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der Ingenieur Ben Raddle überredet seinen bescheidenen, jagdlustigen Vetter Summy Skim, den geerbten Gold-Claim im Klondike nicht zu verkaufen, sondern im großen Goldrausch selbst auszubeuten. Auf der beschwerlichen Reise nach Dawson schließen sich die mutige Goldgräberin Jane Edgerton und ihre Schwester an, während die Texaner Hunter und Malone sich als gefährliche Schurken entpuppen. Doch allen Claims zum Trotz sickert das Gerücht nach Norden, ein Vulkan im Eismeer speie pures Gold, und der wahre Schatz von Klondike liegt vielleicht dort, wo niemand Überleben wagt.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

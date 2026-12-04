@@ -1,0 +1,19 @@
+{
+	"id": "die-belagerung-roms",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Die Belagerung Roms",
+	"slug": "die-belagerung-roms",
+	"aliases": [
+		"Le Siège de Rome"
+	],
+	"year": 1854,
+	"year_display": "1854",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Im Rom der Jahre 1849 zieht das französische Expeditionskorps heran, um den vertriebenen Papst wieder einzusetzen, und unter den Soldaten leidet der junge Henri Formont an einer Melancholie, die ein dunkles Geheimnis hat: Seine Verlobte Marie wurde vom Schurken Andreani Corsetti entführt und in den unterirdischen Gängen einer römischen Villa gefangen gehalten. Mit seinen Freunden Annibal de Vergennes und Jean Taupin hetzt Formont durch die belagerte Stadt, bis der letzte Sturm auf die Villa beginnt. Doch Corsetti, der Todfeind, hat für sich und seine Beute ein Ende vorgesehen, das keine Rettung mehr kennt.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

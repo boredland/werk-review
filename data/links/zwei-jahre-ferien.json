@@ -1,0 +1,14 @@
+[
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/jules-verne/books/zwei-jahre-ferien-erster-band",
+		"label": "Zwei Jahre Ferien"
+	},
+	{
+		"source": "Internet Archive",
+		"format": "Verfilmung",
+		"url": "https://archive.org/details/1974.-zwei-jahre-ferien-teil-4-die-vergessene-insel",
+		"label": "1974. Zwei Jahre Ferien - Teil 4 - Die vergessene Insel"
+	}
+]

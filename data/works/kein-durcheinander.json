@@ -1,0 +1,19 @@
+{
+	"id": "kein-durcheinander",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Kein Durcheinander",
+	"slug": "kein-durcheinander",
+	"aliases": [
+		"Sans dessus dessous / Alles in Ordnung und Der Schuss am Kilimandscharo"
+	],
+	"year": 1889,
+	"year_display": "1889",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Impey Barbicane und Kapitän Nicholl kaufen heimlich die Rechte an einer Erfindung des berühmten, einsitzenden J. T. Maston, der im Gefängnis über eine Formel zur Neigung der Erdachse brütet. Die beiden Milliardenmänner errichten am Kilimandscharo eine gewaltige Kanone, mit der die Erdachse gekippt und der Pole ohne Eis erzwingbar werden soll, und lösen weltweit Panik aus. Nur wenige ahnen, dass hinter dem gigantischen Projekt ein doppeltes Spiel steckt, das nicht der Erde dient, sondern dem eigenen Ruhm.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

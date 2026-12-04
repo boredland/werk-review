@@ -1,0 +1,19 @@
+{
+	"id": "die-propellerinsel",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Die Propellerinsel",
+	"slug": "die-propellerinsel",
+	"aliases": [
+		"L’Île à hélice"
+	],
+	"year": 1895,
+	"year_display": "1895",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Das berühmte Pariser Streichquartett um den Cellisten Sébastien Zorn, mit Frascolin, Yvernès und Pinchinat, strandet auf „Standard-Island\", einer schwimmenden Millionenstadt, die von Schrauben angetrieben durch den Pazifik gleitet und ausschließlich von Milliardären bewohnt wird. Doch die zwei reichsten Familien der Stadt, katholisch und protestantisch, streiten sich, während Piraten unter dem Verräter Sarol auf die elegante Utopie zielen. Als die Insel vom Kurs abtreibt und in einen Strudel gerät, wird klar, dass Milliarden das Gewicht einer Insel nicht retten können.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

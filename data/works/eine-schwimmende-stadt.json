@@ -1,0 +1,19 @@
+{
+	"id": "eine-schwimmende-stadt",
+	"author_id": "jules-verne",
+	"genre_ids": [
+		"roman"
+	],
+	"title": "Eine schwimmende Stadt",
+	"slug": "eine-schwimmende-stadt",
+	"aliases": [
+		"Une ville flottante"
+	],
+	"year": 1871,
+	"year_display": "1871",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "An Bord des Riesen-Passagierdampfers „Great Eastern\" kreuzen sich die Lebenswege von Hunderten Reisenden, und der ungenannte Erzähler trifft auf seinen alten Freund Fabian MacElwin. Dieser verfolgt seit Jahren seine frühere Verlobte Ellen Hodges, die wider Willen einen anderen heiratete und daran fast zerbrach. Als sich das Wetter zuspitzt und die Gegner unversehens im selben Schiff stecken, wird die Überfahrt zum Kampf ums Leben.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}
