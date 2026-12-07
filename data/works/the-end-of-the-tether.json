@@ -1,0 +1,21 @@
+{
+	"id": "the-end-of-the-tether",
+	"author_id": "joseph-conrad",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Das Ende vom Lied",
+	"slug": "the-end-of-the-tether",
+	"aliases": [
+		"The End of the Tether"
+	],
+	"year": 1902,
+	"year_display": "1902",
+	"parent_slugs": [
+		"jugend-erzaehlband"
+	],
+	"fortsetzung_von_ids": [],
+	"plot": "Ein alter Kapitän steht am Ende seines Lebens – und am Ende seiner Kräfte. Um seine Tochter abzusichern und seine Würde zu bewahren, nimmt er noch einmal das Kommando über ein Schiff an. Doch mit jedem Tag auf See wird deutlicher, dass die Zeit nicht nur seinen Körper, sondern auch seine Entscheidungen längst eingeholt hat.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

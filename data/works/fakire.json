@@ -6,7 +6,9 @@
 	],
 	"title": "Fakire",
 	"slug": "fakire",
-	"aliases": [],
+	"aliases": [
+		"Fakirpfade"
+	],
 	"year": 1907,
 	"year_display": "1907",
 	"parent_slugs": [],
