@@ -7,8 +7,8 @@
 	"title": "Der Mohrle",
 	"slug": "der-mohrle",
 	"aliases": [],
-	"year": 1902,
-	"year_display": "1902 / 1932",
+	"year": null,
+	"year_display": "",
 	"parent_slugs": [
 		"gedenkblaetter-erzaehlband"
 	],

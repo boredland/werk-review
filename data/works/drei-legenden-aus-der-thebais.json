@@ -7,8 +7,8 @@
 	"title": "Drei Legenden aus der Thebais (Der Feldteufel, Die süßen Brote, Die beiden Sünder)",
 	"slug": "drei-legenden-aus-der-thebais",
 	"aliases": [],
-	"year": 1907,
-	"year_display": "1907-1909",
+	"year": null,
+	"year_display": "",
 	"parent_slugs": [
 		"fabulierbuch-erzaehlband"
 	],

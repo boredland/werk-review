@@ -7,8 +7,8 @@
 	"title": "Kreisleriana",
 	"slug": "kreisleriana",
 	"aliases": [],
-	"year": 1810,
-	"year_display": "1810-1815",
+	"year": null,
+	"year_display": "",
 	"parent_slugs": [
 		"fantasiestuecke-in-callots-manier-erzaehlband"
 	],

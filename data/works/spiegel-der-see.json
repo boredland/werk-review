@@ -1,0 +1,19 @@
+{
+	"id": "spiegel-der-see",
+	"author_id": "joseph-conrad",
+	"genre_ids": [
+		"bericht"
+	],
+	"title": "Spiegel der See",
+	"slug": "spiegel-der-see",
+	"aliases": [
+		"The mirror of the sea"
+	],
+	"year": 1906,
+	"year_display": "1906",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Der polnischstämmige Matrose Joseph Conrad blickt auf Jahrzehnte zurück, die er auf den Ozeanen der Welt verbracht hat, und macht das Meer zum Spiegel seiner eigenen Seele. Er erzählt von Stürmen und Windstillen, vom Ehrenkodex der Seeleute und von jenen stillen Augenblicken an Bord, in denen ein Mensch seinem Schicksal am nächsten kommt. Doch was Conrad auf den Wellen wirklich suchte, verrät er nur zwischen den Zeilen.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

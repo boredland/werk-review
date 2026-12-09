@@ -7,8 +7,8 @@
 	"title": "Die pilgernde Törin",
 	"slug": "die-pilgernde-toerin",
 	"aliases": [],
-	"year": 1807,
-	"year_display": "1807-1808",
+	"year": null,
+	"year_display": "",
 	"parent_slugs": [
 		"wilhelm-meisters-wanderjahre"
 	],

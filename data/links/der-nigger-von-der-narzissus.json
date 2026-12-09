@@ -12,5 +12,11 @@
 		"url": "https://librivox.org/nigger-of-the-narcissus-version-2-by-joseph-conrad/",
 		"label": "Nigger of the \"Narcissus\" (Version 2)",
 		"librivox_id": "17646"
+	},
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/joseph-conrad/books/der-nigger-vom-narzissus",
+		"label": "The nigger of the \"Narcissus\" / Der Niemand von der „Narcissus“ / Der Nigger vom \"Narzissus\" / Der Bimbo von der \"Narcissus"
 	}
 ]

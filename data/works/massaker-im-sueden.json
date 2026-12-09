@@ -9,8 +9,8 @@
 	"aliases": [
 		"Les Massacres du Midi"
 	],
-	"year": 1839,
-	"year_display": "1839–1840",
+	"year": null,
+	"year_display": "",
 	"parent_slugs": [
 		"beruehmte-kriminalfaelle"
 	],

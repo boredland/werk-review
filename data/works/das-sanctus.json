@@ -7,8 +7,8 @@
 	"title": "Das Sanctus",
 	"slug": "das-sanctus",
 	"aliases": [],
-	"year": 1816,
-	"year_display": "1816/1817",
+	"year": null,
+	"year_display": "",
 	"parent_slugs": [
 		"nachtstuecke-erzaehlband"
 	],

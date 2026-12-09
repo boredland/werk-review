@@ -7,8 +7,8 @@
 	"title": "Ein Doppelquartett",
 	"slug": "ein-doppelquartett",
 	"aliases": [],
-	"year": 1845,
-	"year_display": "1845-1862",
+	"year": null,
+	"year_display": "",
 	"parent_slugs": [
 		"die-elenden"
 	],

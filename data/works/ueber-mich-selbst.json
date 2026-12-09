@@ -1,0 +1,19 @@
+{
+	"id": "ueber-mich-selbst",
+	"author_id": "joseph-conrad",
+	"genre_ids": [
+		"bericht"
+	],
+	"title": "Über mich selbst",
+	"slug": "ueber-mich-selbst",
+	"aliases": [
+		"A personal record / Lebenserinnerungen"
+	],
+	"year": 1912,
+	"year_display": "1912",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Joseph Conrad, geboren als Sohn polnischer Patrioten unter russischer Herrschaft, bricht als junger Mann aus einem Land aus, das es auf den Landkarten kaum noch gibt. Er findet sich unerwartet in der englischen Seefahrt wieder und wird gegen alle Wahrscheinlichkeit zu einem der großen Erzähler der englischen Sprache. Doch wie es einem Fremden gelang, eine neue Heimat in einer fremden Sprache zu finden, das ist die Geschichte, die er hier endlich selbst erzählt.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

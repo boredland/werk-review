@@ -9,8 +9,8 @@
 	"aliases": [
 		"La Royale Maison de Savoie / Emmanuel Philibert"
 	],
-	"year": 1852,
-	"year_display": "1852-1856",
+	"year": null,
+	"year_display": "",
 	"parent_slugs": [
 		"haus-savoyen"
 	],

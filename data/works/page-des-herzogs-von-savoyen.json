@@ -9,8 +9,8 @@
 	"aliases": [
 		"Le Page du duc de Savoie"
 	],
-	"year": 1854,
-	"year_display": "1854-1855",
+	"year": null,
+	"year_display": "",
 	"parent_slugs": [
 		"haus-savoyen"
 	],
