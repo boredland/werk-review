@@ -1,0 +1,25 @@
+{
+	"id": "zuericher-novellen",
+	"author_id": "gottfried-keller",
+	"genre_ids": [
+		"erzaehlband"
+	],
+	"title": "Züricher Novellen",
+	"slug": "zuericher-novellen",
+	"aliases": [],
+	"year": 1877,
+	"year_display": "1877",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "In dieser Sammlung feinsinniger Novellen öffnet Gottfried Keller ein facettenreiches Fenster in das Leben der Menschen des 19. Jahrhunderts in und um Zürich. Ob es um verwegene Missverständnisse, gesellschaftliche Zwänge oder die Suche nach Liebe und Anerkennung geht – Keller zeigt mit scharfem Blick, feiner Ironie und psychologischem Tiefgang, wie eng Freude und Tragik oft beieinanderliegen.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": [
+		{
+			"source": "Projekt Gutenberg-DE",
+			"format": "Volltext",
+			"url": "https://projekt-gutenberg.org/authors/gottfried-keller/books/zuericher-novellen",
+			"label": "E-Book",
+			"manual": true
+		}
+	]
+}

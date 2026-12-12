@@ -1,0 +1,27 @@
+{
+	"id": "dietegen",
+	"author_id": "gottfried-keller",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Dietegen",
+	"slug": "dietegen",
+	"aliases": [],
+	"year": 1873,
+	"year_display": "1873–1874",
+	"parent_slugs": [
+		"die-leute-von-seldwyla-teil-ii"
+	],
+	"fortsetzung_von_ids": [],
+	"plot": "Dietegen, ein junger Mann aus bescheidenen Verhältnissen, gerät durch Mut, Entschlossenheit und eine Portion List in die Wirren von Liebe, Ehrgeiz und gesellschaftlichen Erwartungen. Keller entfaltet eine Geschichte voller Konflikte und Verwicklungen, in der persönliche Ambitionen, Loyalität und das Streben nach Glück untrennbar miteinander verwoben sind.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": [
+		{
+			"source": "Projekt Gutenberg-DE",
+			"format": "Volltext",
+			"url": "https://projekt-gutenberg.org/authors/gottfried-keller/books/gottfried-keller-dietegen",
+			"label": "E-Book",
+			"manual": true
+		}
+	]
+}

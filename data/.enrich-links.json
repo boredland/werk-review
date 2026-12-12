@@ -2945,7 +2945,7 @@
 	},
 	"catriona": {
 		"hash": "6489f94f14c1",
-		"at": "2026-11-10"
+		"at": "2026-12-12"
 	},
 	"der-schatz-von-franchard": {
 		"hash": "e61ffd9be7f7",
@@ -2981,7 +2981,7 @@
 	},
 	"der-pavillon-an-den-duenen": {
 		"hash": "e991a5e46b70",
-		"at": "2026-11-10"
+		"at": "2026-12-12"
 	},
 	"der-selbstmoerderklub": {
 		"hash": "3b426ebb6ab1",
@@ -3005,7 +3005,7 @@
 	},
 	"die-krumme-janet": {
 		"hash": "c61d27c62794",
-		"at": "2026-11-10"
+		"at": "2026-12-12"
 	},
 	"die-insel-der-stimmen": {
 		"hash": "5980e20e791a",
@@ -3353,15 +3353,15 @@
 	},
 	"das-haus-des-alchemisten": {
 		"hash": "a7cc2fc9ee55",
-		"at": "2026-11-06"
+		"at": "2026-12-12"
 	},
 	"das-gruene-gesicht": {
 		"hash": "370acf23945c",
-		"at": "2026-11-06"
+		"at": "2026-12-12"
 	},
 	"das-tor-zum-phoenix": {
 		"hash": "9993aec3648a",
-		"at": "2026-11-06"
+		"at": "2026-12-12"
 	},
 	"der-herr-kommerzienrat-kuno-hinrichsen-und-der-bueßer-lalaládschpat-rai": {
 		"hash": "59ad2cf7de3f",
@@ -3409,7 +3409,7 @@
 	},
 	"der-untergang": {
 		"hash": "2212569cda1e",
-		"at": "2026-11-06"
+		"at": "2026-12-12"
 	},
 	"der-weiße-dominikaner": {
 		"hash": "706c3d55304b",
@@ -3417,7 +3417,7 @@
 	},
 	"die-erstuermung-von-serajewo": {
 		"hash": "a7e4a5b3e74d",
-		"at": "2026-11-06"
+		"at": "2026-12-12"
 	},
 	"die-erzaehlung-vom-rechtsgelehrten-dr-hulbert": {
 		"hash": "8f7a89fac69a",
@@ -3453,7 +3453,7 @@
 	},
 	"gerhart-hauptmann-auf-freiersfueßen-im-bischofsberg": {
 		"hash": "8b9559e30e33",
-		"at": "2026-11-06"
+		"at": "2026-12-12"
 	},
 	"im-palast-von-minos": {
 		"hash": "44c4526c93c4",
@@ -3497,7 +3497,7 @@
 	},
 	"tiefseefische-i": {
 		"hash": "0635dc3ef5f6",
-		"at": "2026-11-06"
+		"at": "2026-12-12"
 	},
 	"tiefseefische-ii": {
 		"hash": "55f0dcb98b6a",
@@ -4234,5 +4234,333 @@
 	"ueber-mich-selbst": {
 		"hash": "ad7805238d67",
 		"at": "2026-12-09"
+	},
+	"der-gruene-heinrich-erste-fassung": {
+		"hash": "b644e1736d5e",
+		"at": "2026-12-12"
+	},
+	"der-landvogt-von-greifensee": {
+		"hash": "ac3d4dabc2fb",
+		"at": "2026-12-12"
+	},
+	"das-sinngedicht": {
+		"hash": "b55e6138c017",
+		"at": "2026-12-12"
+	},
+	"die-bettlerin-vom-pont-des-arts": {
+		"hash": "84b4ddfd5f66",
+		"at": "2026-12-12"
+	},
+	"abner-der-jude-der-nichts-gesehen-hat": {
+		"hash": "c24f1dc1a2be",
+		"at": "2026-12-12"
+	},
+	"das-verlorene-lachen": {
+		"hash": "f52a6beb65af",
+		"at": "2026-12-12"
+	},
+	"der-narr-auf-manegg": {
+		"hash": "e90132e7422a",
+		"at": "2026-12-12"
+	},
+	"der-mann-im-mond": {
+		"hash": "e71881a0df9f",
+		"at": "2026-12-12"
+	},
+	"das-tanzlegendchen": {
+		"hash": "4bc591fb007f",
+		"at": "2026-12-12"
+	},
+	"der-gruene-heinrich-zweite-fassung": {
+		"hash": "b18afadff0d2",
+		"at": "2026-12-12"
+	},
+	"das-gewitter": {
+		"hash": "104128b44498",
+		"at": "2026-12-12"
+	},
+	"das-wirtshaus-im-spessart-rahmenerzaehlung": {
+		"hash": "0b7598643101",
+		"at": "2026-12-12"
+	},
+	"das-kalte-herz": {
+		"hash": "8b9b0f461292",
+		"at": "2026-12-12"
+	},
+	"das-bild-des-kaisers": {
+		"hash": "a7059e9d06d0",
+		"at": "2026-12-12"
+	},
+	"das-maerchen-vom-falschen-prinzen": {
+		"hash": "75f55e094c76",
+		"at": "2026-12-12"
+	},
+	"der-zwerg-nase": {
+		"hash": "8f1f135bdf17",
+		"at": "2026-12-12"
+	},
+	"der-schneidergeselle-welcher-den-herrn-spielt": {
+		"hash": "3cbdf67783ee",
+		"at": "2026-12-12"
+	},
+	"der-schmied-seines-glueckes": {
+		"hash": "3af3a2454f9c",
+		"at": "2026-12-12"
+	},
+	"die-errettung-fatmes": {
+		"hash": "7e60392378aa",
+		"at": "2026-12-12"
+	},
+	"die-arme-baronin": {
+		"hash": "de2fec806596",
+		"at": "2026-12-12"
+	},
+	"die-geschichte-almansors": {
+		"hash": "0d18ec9a9283",
+		"at": "2026-12-12"
+	},
+	"die-drei-gerechten-kammacher": {
+		"hash": "c3c33d70f8ca",
+		"at": "2026-12-12"
+	},
+	"die-buecher-und-die-lesewelt": {
+		"hash": "bc0010853a68",
+		"at": "2026-12-12"
+	},
+	"die-berlocken": {
+		"hash": "a2f84f8e89e2",
+		"at": "2026-12-12"
+	},
+	"die-geisterseher": {
+		"hash": "64dee46b0a73",
+		"at": "2026-12-12"
+	},
+	"die-geschichte-von-der-abgehauenen-hand": {
+		"hash": "6d69a25e44e3",
+		"at": "2026-12-12"
+	},
+	"die-geschichte-von-kalif-storch": {
+		"hash": "89f6cb5bcdfb",
+		"at": "2026-12-12"
+	},
+	"bettagsmandate": {
+		"hash": "f3a927cd0663",
+		"at": "2026-12-12"
+	},
+	"die-hoehle-von-steenfoll-eine-schottlaendische-sage": {
+		"hash": "a1304b205b68",
+		"at": "2026-12-12"
+	},
+	"die-jungfrau-als-ritter": {
+		"hash": "4b0d14f8acb0",
+		"at": "2026-12-12"
+	},
+	"die-jungfrau-und-der-teufel": {
+		"hash": "07dbaa6d80ca",
+		"at": "2026-12-12"
+	},
+	"der-scheich-von-alessandria-und-seine-sklaven-rahmenerzaehlung": {
+		"hash": "039db10f07cf",
+		"at": "2026-12-12"
+	},
+	"das-faehnlein-der-sieben-aufrechten": {
+		"hash": "4730103c5d5c",
+		"at": "2026-12-12"
+	},
+	"der-schlimmheilige-vitalis": {
+		"hash": "d144e11c3d99",
+		"at": "2026-12-12"
+	},
+	"die-jungfrau-und-die-nonne": {
+		"hash": "dd0de6fdcf75",
+		"at": "2026-12-12"
+	},
+	"der-affe-als-mensch": {
+		"hash": "e79a31752684",
+		"at": "2026-12-12"
+	},
+	"die-letzten-ritter-von-marienburg": {
+		"hash": "866b267b8aa8",
+		"at": "2026-12-12"
+	},
+	"die-leute-von-seldwyla-teil-i": {
+		"hash": "d36cf697bc7a",
+		"at": "2026-12-12"
+	},
+	"die-leute-von-seldwyla-teil-ii": {
+		"hash": "2ba2558e79e3",
+		"at": "2026-12-12"
+	},
+	"die-saengerin": {
+		"hash": "af3b0216f332",
+		"at": "2026-12-12"
+	},
+	"lichtenstein": {
+		"hash": "84e367805be8",
+		"at": "2026-12-12"
+	},
+	"die-geschichte-von-dem-gespensterschiff": {
+		"hash": "cc6cb0471040",
+		"at": "2026-12-12"
+	},
+	"die-sage-vom-hirschgulden": {
+		"hash": "c07c62d1e259",
+		"at": "2026-12-12"
+	},
+	"die-geschichte-von-dem-kleinen-muck": {
+		"hash": "a1c30e439e8f",
+		"at": "2026-12-12"
+	},
+	"dietegen": {
+		"hash": "1a3fe73ca266",
+		"at": "2026-12-12"
+	},
+	"die-misslungene-vergiftung": {
+		"hash": "00f7dbc5fed3",
+		"at": "2026-12-12"
+	},
+	"maerchen-almanach-auf-das-jahr-1826-für-soehne-und-toechter-gebildeter-staende": {
+		"hash": "5f83a20b00c7",
+		"at": "2026-12-12"
+	},
+	"die-karawane-rahmenerzaehlung": {
+		"hash": "8d53a793070d",
+		"at": "2026-12-12"
+	},
+	"die-reise-in-die-unterwelt": {
+		"hash": "101870a4f7c2",
+		"at": "2026-12-12"
+	},
+	"don-correa": {
+		"hash": "5b7293eb6f94",
+		"at": "2026-12-12"
+	},
+	"dorotheas-blumenkoerbchen": {
+		"hash": "720291b7c9b2",
+		"at": "2026-12-12"
+	},
+	"eine-nacht-auf-dem-uto": {
+		"hash": "d8f2986240a8",
+		"at": "2026-12-12"
+	},
+	"maerchen-almanach-auf-das-jahr-1827-für-soehne-und-toechter-gebildeter-staende": {
+		"hash": "a626a92b758e",
+		"at": "2026-12-12"
+	},
+	"maerchen-almanach-auf-das-jahr-1828-für-soehne-und-toechter-gebildeter-staende": {
+		"hash": "7a6e789a376a",
+		"at": "2026-12-12"
+	},
+	"eugenia": {
+		"hash": "332100f1b34e",
+		"at": "2026-12-12"
+	},
+	"fabel": {
+		"hash": "0a9f5f74456e",
+		"at": "2026-12-12"
+	},
+	"die-missbrauchten-liebesbriefe": {
+		"hash": "df29a613fdb3",
+		"at": "2026-12-12"
+	},
+	"der-wahltag": {
+		"hash": "e55732a855d2",
+		"at": "2026-12-12"
+	},
+	"saids-schicksale": {
+		"hash": "a0434d2fecb6",
+		"at": "2026-12-12"
+	},
+	"frau-regel-amrain-und-ihr-juengster": {
+		"hash": "a4af0b680ebb",
+		"at": "2026-12-12"
+	},
+	"jud-suess": {
+		"hash": "2131650e4290",
+		"at": "2026-12-12"
+	},
+	"gretchen-und-die-meerkatze": {
+		"hash": "bb082c0fbc04",
+		"at": "2026-12-12"
+	},
+	"hadlaub": {
+		"hash": "e2c5eb5531e2",
+		"at": "2026-12-12"
+	},
+	"kleider-machen-leute": {
+		"hash": "6977062a14b7",
+		"at": "2026-12-12"
+	},
+	"martin-salander": {
+		"hash": "8e4ba95ca93b",
+		"at": "2026-12-12"
+	},
+	"meretlein": {
+		"hash": "f0587557f107",
+		"at": "2026-12-12"
+	},
+	"pankraz-der-schmoller": {
+		"hash": "e99c75d25b03",
+		"at": "2026-12-12"
+	},
+	"mitteilungen-aus-den-memoiren-des-satan": {
+		"hash": "25e9cef17f39",
+		"at": "2026-12-12"
+	},
+	"othello": {
+		"hash": "5340b44499b6",
+		"at": "2026-12-12"
+	},
+	"parabel": {
+		"hash": "5236966302cd",
+		"at": "2026-12-12"
+	},
+	"lenz": {
+		"hash": "fffcbaa7bdf6",
+		"at": "2026-12-12"
+	},
+	"phantasien-im-bremer-ratskeller": {
+		"hash": "f70e4964437f",
+		"at": "2026-12-12"
+	},
+	"regine": {
+		"hash": "0aa3af02660a",
+		"at": "2026-12-12"
+	},
+	"reisetage": {
+		"hash": "da8c0b0465c6",
+		"at": "2026-12-12"
+	},
+	"romeo-und-julia-auf-dem-dorfe": {
+		"hash": "b196fe0ff0d5",
+		"at": "2026-12-12"
+	},
+	"sieben-legenden": {
+		"hash": "fbce80f781ae",
+		"at": "2026-12-12"
+	},
+	"spiegel-das-kaetzchen-ein-maerchen": {
+		"hash": "772885f1b278",
+		"at": "2026-12-12"
+	},
+	"ursula": {
+		"hash": "f1360c92f406",
+		"at": "2026-12-12"
+	},
+	"vom-fichtenbaum-dem-teiche-und-den-wolken": {
+		"hash": "699e0892326c",
+		"at": "2026-12-12"
+	},
+	"verschiedene-freiheitskaempfer": {
+		"hash": "219ade1a4d1c",
+		"at": "2026-12-12"
+	},
+	"von-einer-toerichten-jungfrau": {
+		"hash": "749b60edc4a8",
+		"at": "2026-12-12"
+	},
+	"zuericher-novellen": {
+		"hash": "92496cfa63c8",
+		"at": "2026-12-12"
 	}
 }

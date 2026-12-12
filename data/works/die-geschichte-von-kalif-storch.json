@@ -1,0 +1,19 @@
+{
+	"id": "die-geschichte-von-kalif-storch",
+	"author_id": "wilhelm-hauff",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Die Geschichte von Kalif Storch",
+	"slug": "die-geschichte-von-kalif-storch",
+	"aliases": [],
+	"year": 1825,
+	"year_display": "1825",
+	"parent_slugs": [
+		"maerchen-almanach-auf-das-jahr-1826-für-soehne-und-toechter-gebildeter-staende"
+	],
+	"fortsetzung_von_ids": [],
+	"plot": "Ein mächtiger Kalif und sein neugieriger Wesir gelangen durch ein geheimnisvolles Zauberpulver in den Besitz der Fähigkeit, sich in Störche zu verwandeln. Begeistert von dieser neuen Freiheit, vergessen sie jedoch eine entscheidende Regel des Zaubers – und verlieren dadurch die Kontrolle über ihr eigenes Schicksal. Bald geraten sie in eine Welt, in der ein falsches Wort über Freiheit oder Gefangenschaft entscheidet.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

@@ -1,0 +1,29 @@
+{
+	"id": "die-missbrauchten-liebesbriefe",
+	"author_id": "gottfried-keller",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Die mißbrauchten Liebesbriefe",
+	"slug": "die-missbrauchten-liebesbriefe",
+	"aliases": [
+		"Die missbrauchten Liebesbriefe"
+	],
+	"year": 1873,
+	"year_display": "1873–1874",
+	"parent_slugs": [
+		"die-leute-von-seldwyla-teil-ii"
+	],
+	"fortsetzung_von_ids": [],
+	"plot": "In dieser feinsinnigen Novelle erzählt Gottfried Keller von den Verwicklungen, die entstehen, wenn Liebesbriefe in falsche Hände geraten. Mit scharfem Blick für menschliche Schwächen, Ironie und psychologischer Genauigkeit zeigt Keller, wie Missverständnisse, Eitelkeiten und Intrigen das Leben seiner Figuren durcheinanderbringen. Die Liebesbriefe, ursprünglich Ausdruck von Zuneigung und Vertrauen, werden zum Spielball der Manipulation – und entfachen ein humorvolles, zugleich nachdenkliches Chaos.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": [
+		{
+			"source": "Projekt Gutenberg-DE",
+			"format": "Volltext",
+			"url": "https://projekt-gutenberg.org/authors/gottfried-keller/books/g-keller-die-missbrauchten-liebesbriefe",
+			"label": "E-Book",
+			"manual": true
+		}
+	]
+}

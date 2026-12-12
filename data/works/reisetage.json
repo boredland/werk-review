@@ -1,0 +1,25 @@
+{
+	"id": "reisetage",
+	"author_id": "gottfried-keller",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Reisetage",
+	"slug": "reisetage",
+	"aliases": [],
+	"year": null,
+	"year_display": "postum veröffentlicht",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Eine Gruppe von Freunden begibt sich auf eine ausgedehnte Wanderung durch die Natur, wo sie nicht nur körperliche Mühen und kleine Abenteuer meistern müssen, sondern auch die Gelegenheit haben, Erfahrungen, Wissen und Lebensweisheiten miteinander zu teilen. Die Reise wird zu einem Spiegelbild menschlicher Gemeinschaft, Freundschaft und der Freude an Entdeckung und Erkenntnis.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": [
+		{
+			"source": "Projekt Gutenberg-DE",
+			"format": "Volltext",
+			"url": "https://projekt-gutenberg.org/authors/gottfried-keller/books/nachgelassene-erzaehlungen/chapter/11",
+			"label": "E-Book",
+			"manual": true
+		}
+	]
+}

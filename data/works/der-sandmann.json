@@ -7,8 +7,8 @@
 	"title": "Der Sandmann",
 	"slug": "der-sandmann",
 	"aliases": [],
-	"year": null,
-	"year_display": "",
+	"year": 1815,
+	"year_display": "1815 -1817",
 	"parent_slugs": [
 		"nachtstuecke-erzaehlband"
 	],

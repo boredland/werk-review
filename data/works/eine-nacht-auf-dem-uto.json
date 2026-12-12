@@ -1,0 +1,25 @@
+{
+	"id": "eine-nacht-auf-dem-uto",
+	"author_id": "gottfried-keller",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Eine Nacht auf dem Uto",
+	"slug": "eine-nacht-auf-dem-uto",
+	"aliases": [],
+	"year": null,
+	"year_display": "postum veröffentlicht",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Ein einsamer Wanderer steigt in der Abenddämmerung auf den Uto hinauf. Hoch über dem Zürichsee erlebt er das überwältigende Schauspiel von Sonnenuntergang, Mondaufgang und nächtlicher Landschaft. Doch je tiefer die Nacht über den Berg hereinbricht, desto stärker verwandelt sich die äußere Natur in eine innere Erlebniswelt voller Träume, Visionen und existenzieller Fragen.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": [
+		{
+			"source": "Projekt Gutenberg-DE",
+			"format": "Volltext",
+			"url": "https://projekt-gutenberg.org/authors/gottfried-keller/books/nachgelassene-erzaehlungen/chapter/7",
+			"label": "E-Book",
+			"manual": true
+		}
+	]
+}

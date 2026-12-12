@@ -1,0 +1,28 @@
+{
+	"id": "der-wahltag",
+	"author_id": "gottfried-keller",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Der Wahltag",
+	"slug": "der-wahltag",
+	"aliases": [
+		"Die Verantwortung tragen wir alle: Der Wahltag",
+		"Der Wahltag. Eine eidgenössische Geschichte"
+	],
+	"year": 1866,
+	"year_display": "1866",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Am ersten Maisonntag sitzt der alte Friedensrichter Berghansli in stiller Ruhe und studiert die Wahlproklamation, die das Volk zur Teilnahme an den Erneuerungswahlen aufruft – doch während er über den Ton und die Sprache politischer Appelle nachsinnt, wird ihm bewusst, wie ernst und lebendig die Teilnahme jedes Einzelnen an der Gemeinschaft ist. Im weiteren Verlauf der Erzählung entfaltet sich ein lebendiges Porträt des politischen Alltags: Gespräche, Argumente und Alltagsweisheiten zeigen, wie Wahlpflicht, Bürgersinn und menschliche Eitelkeit miteinander ringen. Keller beobachtet mit feinem Realismus und stiller Ironie, wie aus scheinbar banalen Alltagsszenen ein vielschichtiges Bild von Demokratie, Verantwortung und gesellschaftlicher Teilhabe wird.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": [
+		{
+			"source": "Projekt Gutenberg-DE",
+			"format": "Volltext",
+			"url": "https://projekt-gutenberg.org/authors/gottfried-keller/books/nachgelassene-erzaehlungen/chapter/5",
+			"label": "E-Book",
+			"manual": true
+		}
+	]
+}

@@ -1,0 +1,37 @@
+[
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/kleider-machen-leute-by-gottfried-keller/",
+		"label": "Kleider machen Leute",
+		"librivox_id": "545"
+	},
+	{
+		"source": "LibriVox",
+		"format": "Hörbuch",
+		"url": "https://librivox.org/erzaehlungen-aus-die-leute-von-seldwyla-by-gottfried-keller/",
+		"label": "Erzählungen aus 'Die Leute von Seldwyla'",
+		"librivox_id": "4079"
+	},
+	{
+		"source": "Projekt Gutenberg-DE",
+		"format": "Volltext",
+		"url": "https://projekt-gutenberg.org/authors/gottfried-keller/books/g-keller-kleider-machen-leute",
+		"label": "Kleider machen Leute"
+	},
+	{
+		"source": "Internet Archive",
+		"format": "Volltext / Download",
+		"url": "https://archive.org/details/kleidermachenle00kellgoog",
+		"label": "Kleider machen Leute",
+		"formats": [
+			"EPUB"
+		]
+	},
+	{
+		"source": "Internet Archive",
+		"format": "Verfilmung",
+		"url": "https://archive.org/details/kleider-machen-leute-1940",
+		"label": "Kleider Machen Leute (\"Clothes Make the Man\") [1940]"
+	}
+]

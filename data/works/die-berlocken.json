@@ -1,0 +1,19 @@
+{
+	"id": "die-berlocken",
+	"author_id": "gottfried-keller",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Die Berlocken",
+	"slug": "die-berlocken",
+	"aliases": [],
+	"year": 1881,
+	"year_display": "1881",
+	"parent_slugs": [
+		"das-sinngedicht"
+	],
+	"fortsetzung_von_ids": [],
+	"plot": "In dieser Novelle gerät ein einfaches Handwerkerleben durch eine Reihe scheinbar kleiner Ereignisse aus dem Gleichgewicht. Keller erzählt von Menschen, die sich in Alltag, Liebe und Besitzfragen verstricken, und von den unerwarteten Folgen, die ein kleines Schmuckstück – die titelgebenden Berlocken – auf Freundschaft, Ehre und menschliche Beziehungen haben kann.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

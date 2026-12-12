@@ -1,0 +1,25 @@
+{
+	"id": "vom-fichtenbaum-dem-teiche-und-den-wolken",
+	"author_id": "gottfried-keller",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Vom Fichtenbaum, dem Teiche und den Wolken",
+	"slug": "vom-fichtenbaum-dem-teiche-und-den-wolken",
+	"aliases": [],
+	"year": null,
+	"year_display": "postum veröffentlicht",
+	"parent_slugs": [],
+	"fortsetzung_von_ids": [],
+	"plot": "Ein Fichtenbaum, ein stiller Teich und die vorbeiziehenden Wolken scheinen auf den ersten Blick nur natürliche Erscheinungen der Landschaft zu sein. Doch in Kellers poetischer Erzählung spiegeln sie die tiefen Stimmungen und Reflexionen des Beobachters wider: Sehnsucht, Staunen und die flüchtige Schönheit der Welt verbinden sich zu einem meditativen Erlebnis.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": [
+		{
+			"source": "Projekt Gutenberg-DE",
+			"format": "Volltext",
+			"url": "https://projekt-gutenberg.org/authors/gottfried-keller/books/vom-fichtenbaum-dem-teiche-und-den-wolken",
+			"label": "E-Book",
+			"manual": true
+		}
+	]
+}

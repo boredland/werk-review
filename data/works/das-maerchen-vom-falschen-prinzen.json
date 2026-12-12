@@ -1,0 +1,19 @@
+{
+	"id": "das-maerchen-vom-falschen-prinzen",
+	"author_id": "wilhelm-hauff",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Das Märchen vom falschen Prinzen",
+	"slug": "das-maerchen-vom-falschen-prinzen",
+	"aliases": [],
+	"year": 1825,
+	"year_display": "1825",
+	"parent_slugs": [
+		"maerchen-almanach-auf-das-jahr-1826-für-soehne-und-toechter-gebildeter-staende"
+	],
+	"fortsetzung_von_ids": [],
+	"plot": "Ein junger Schneidergeselle gerät in eine Welt voller Glanz und Macht, als er von einem listigen Offizier dazu überredet wird, sich als reicher und vornehmer Prinz auszugeben. Anfangs scheint das Spiel mit der Identität ein harmloser Spaß zu sein, doch schon bald wächst die Verstrickung in Täuschung, Ehrgeiz und gesellschaftliche Erwartungen. Zwischen Verstellung und Wahrheit droht der junge Mann die Kontrolle über sein eigenes Schicksal zu verlieren.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}

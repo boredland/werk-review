@@ -1,0 +1,27 @@
+{
+	"id": "spiegel-das-kaetzchen-ein-maerchen",
+	"author_id": "gottfried-keller",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Spiegel, das Kätzchen. Ein Märchen",
+	"slug": "spiegel-das-kaetzchen-ein-maerchen",
+	"aliases": [],
+	"year": 1856,
+	"year_display": "1856",
+	"parent_slugs": [
+		"die-leute-von-seldwyla-teil-i"
+	],
+	"fortsetzung_von_ids": [],
+	"plot": "Nach dem Tod seiner geliebten Herrin findet sich der elegante und kluge Kater Spiegel allein und hungrig wieder, bis der Stadthexenmeister Pineiß ihm einen scheinbar vorteilhaften Handel anbietet: Für üppige Verpflegung im Tausch gegen sein Fett. Doch Spiegel – gewitzt wie ein Märchenkater – nutzt seine Eloquenz, gewitzte Lügengeschichten und Intrigen, um nicht nur dem drohenden Schicksal zu entkommen, sondern auch sein Schicksal selbst zu wenden. Auf satirische und fantasievolle Weise verwebt Keller Fabel, Witz und Gesellschaftskritik zu einer unvergesslichen Erzählung um List, Überleben und Selbstbestimmung.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": [
+		{
+			"source": "Projekt Gutenberg-DE",
+			"format": "Volltext",
+			"url": "https://projekt-gutenberg.org/authors/gottfried-keller/books/gottfried-keller-die-leute-von-seldwyla/chapter/7",
+			"label": "E-Book",
+			"manual": true
+		}
+	]
+}

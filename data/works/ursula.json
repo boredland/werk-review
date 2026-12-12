@@ -1,0 +1,19 @@
+{
+	"id": "ursula",
+	"author_id": "gottfried-keller",
+	"genre_ids": [
+		"erzaehlung"
+	],
+	"title": "Ursula",
+	"slug": "ursula",
+	"aliases": [],
+	"year": 1877,
+	"year_display": "1877",
+	"parent_slugs": [
+		"zuericher-novellen"
+	],
+	"fortsetzung_von_ids": [],
+	"plot": "Ursula, ein junges Mädchen aus einfachen Verhältnissen, wächst in einer Welt voller sozialer Schranken, Missverständnisse und menschlicher Eitelkeiten auf. Keller erzählt, wie sie zwischen Pflichtbewusstsein, Liebe und persönlichen Träumen navigiert und dabei die Härten und Schönheiten des Lebens kennenlernt. Ihre Begegnungen mit unterschiedlichen Menschen – von fürsorglich bis manipulativ – spiegeln die Spannungen zwischen gesellschaftlichen Erwartungen und individuellem Glück wider.",
+	"source_note": "[KI-generierter Inhalt]",
+	"sources": []
+}
